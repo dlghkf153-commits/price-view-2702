@@ -130,6 +130,9 @@ tr.on td,td.on,th.on{background:var(--band)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.bar{position:static;box-shadow:none}.tabs,#edit,.gbtn{display:none}[role=tabpanel][hidden]{display:block!important;content-visibility:visible!important}.card,.row,.tile{break-inside:avoid}}
+/* 휴대폰으로 열었을 때 PC 권장 팝업 */
+#pc{border:0;border-radius:16px;padding:24px;width:min(360px,calc(100vw - 32px));background:#fff;color:var(--ink);box-shadow:0 16px 48px rgba(27,36,48,.22);text-align:center}#pc::backdrop{background:rgba(27,36,48,.5)}#pc:modal{overscroll-behavior:contain}
+#pc h2{margin:0;font-size:18px}#pc p{margin:8px 0 18px;font-size:14px;color:var(--sub)}#pc button{width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;padding:12px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -138,6 +141,11 @@ tr.on td,td.on,th.on{background:var(--band)}
 <p class="intro">컷은 그대로 두고 펌, 염색, 클리닉을 올리는 가격안이에요. 주변 미용실과 비교한 위치와 한 달 이윤을 볼 수 있어요.</p>
 <div class="meta">에이컨셉 구의스타점 2층 · 미확정 가격안 · 금액 단위 만원 · 2026-12-22 기준</div>
 </header>
+<dialog id="pc" aria-labelledby="pch" aria-describedby="pcd">
+<h2 id="pch">PC로 보는 걸 추천해요</h2>
+<p id="pcd">표와 그래프가 많아 휴대폰에서는 보기 어려워요.</p>
+<form method="dialog"><button autofocus>휴대폰으로 볼게요</button></form>
+</dialog>
 <dialog id="guide" closedby="any" aria-labelledby="gh">
 <h2 id="gh">이렇게 보면 돼요</h2>
 <section><h3>필터로 숫자 바꾸기</h3>
@@ -571,6 +579,9 @@ $("gopen").addEventListener("click",()=>$("guide").showModal());
 if(!("closedBy" in HTMLDialogElement.prototype)) $("guide").addEventListener("click",e=>{ if(e.target===e.currentTarget){ const q=e.target.getBoundingClientRect(); if(e.clientX<q.left||e.clientX>q.right||e.clientY<q.top||e.clientY>q.bottom) e.target.close(); } });
 PLAN=planOf(scen); legends(); render();
 let lastW=innerWidth; addEventListener("resize",()=>{ if(innerWidth!==lastW){ lastW=innerWidth; render(); } });
+// 휴대폰으로 열면 PC를 권한다. 닫은 뒤 새로고침해도 다시 뜨지 않고, 링크를 새로 열면 다시 뜬다
+{ const d=document.getElementById("pc"), phone=Math.min(screen.width,screen.height)<760&&(matchMedia("(pointer:coarse)").matches||/Mobi/i.test(navigator.userAgent)); let seen; try{ seen=sessionStorage.getItem("pc"); }catch{}
+  d.addEventListener("close",()=>{ try{ sessionStorage.setItem("pc","1"); }catch{} }); if(phone&&!seen) d.showModal(); }
 </script>
 </body>
 </html>
