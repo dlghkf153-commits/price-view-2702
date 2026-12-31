@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>구의스타점 2월 인상안: 가격 위치와 이윤</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1b2430;--sub:#5b6675;--line:#e3e7ec;--neutral:#b1b9c3;--accent:#1356f0;--band:#e8effe;--bait:#eceff3;--low:#d3d9e0;--mid:#8f9aa8;--prem:#3d4754;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,system-ui,sans-serif;font-size:14px;line-height:1.55;letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:anywhere}
+header,main,.bar .in{max-width:1080px;margin:0 auto;padding-inline:20px}
+header{padding-block:28px 14px}
+main{padding-bottom:64px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-0.02em}
+h2{font-size:18px;margin:0 0 2px;letter-spacing:-0.01em}
+h3{font-size:14px;margin:20px 0 4px}
+.meta{color:var(--sub);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-top:16px}
+.note{font-size:12.5px;color:var(--sub);margin:10px 0 0}
+.head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+
+/* 상단 고정: 조작 버튼 + 탭 */
+.bar{position:sticky;top:0;z-index:5;background:var(--card);border-block:1px solid var(--line);box-shadow:0 4px 14px rgba(27,36,48,.06)}
+.panel{display:flex;flex-wrap:wrap;gap:6px 32px;padding-top:10px}
+.panel fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;align-items:center;gap:10px}
+:is(.panel legend,.tl){float:left;width:82px;padding:0;font-size:13px;font-weight:600;line-height:1.3;display:flex;align-items:center;gap:7px;white-space:nowrap}
+:is(.panel legend,.tl) span span{display:block;font-weight:400;color:var(--sub);font-size:11.5px}
+/* 기능 구분 점: 버튼 줄과 가이드가 같은 번호와 색을 쓴다 */
+.pt{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font-size:11px;font-weight:700;font-style:normal;line-height:1}
+.pt.a{background:var(--accent);color:#fff}.pt.b{background:var(--prem);color:#fff}.pt.c{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.tabrow{display:flex;align-items:center;gap:10px;margin-top:6px}
+.opts{display:inline-flex;background:var(--bg);border-radius:8px;padding:3px}
+.opts label{position:relative;cursor:pointer}.opts input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.opts span{display:block;padding:5px 12px;border-radius:6px;font-size:13px;color:var(--sub);white-space:nowrap}
+.opts small{display:block;font-size:11px;font-weight:400;line-height:1.3;opacity:.85}
+.opts label:hover span{color:var(--ink)}.opts input:focus-visible+span{outline:2px solid var(--accent);outline-offset:1px}
+.ours input:checked+span{background:var(--accent);color:#fff;font-weight:600}
+.mkt input:checked+span{background:#fff;color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--prem)}
+.mkt:disabled .opts{opacity:.4}.mkt:disabled :is(label,input){cursor:not-allowed}
+.tabs{display:flex;flex:1;min-width:0;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs button{border:0;background:none;font:inherit;font-size:14px;color:var(--sub);padding:9px 14px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.tabs button:focus-visible{outline-offset:-3px}
+
+/* 가이드 */
+.gbtn{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:7px 12px;font:inherit;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}.gbtn:hover{border-color:var(--neutral)}
+#guide{border:0;border-radius:16px;padding:24px;width:min(420px,calc(100vw - 32px));color:var(--ink);box-shadow:0 16px 48px rgba(27,36,48,.22)}#guide::backdrop{background:rgba(27,36,48,.4)}
+#guide ol{list-style:none;margin:16px 0;padding:0;display:grid;gap:14px}#guide li{display:flex;gap:10px}#guide li .pt{margin-top:2px}#guide li b{display:block}#guide p{margin:0;font-size:13px;color:var(--sub)}
+#guide form{margin-top:18px}#guide form button{width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;padding:11px;cursor:pointer}
+.phase{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.phase dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:3px 12px}.phase dd{margin:0;color:var(--ink);font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+
+.intro{margin:0 0 4px;font-size:15px}
+.lead{margin-top:22px}.lead h2{font-size:20px;line-height:1.4;letter-spacing:-.02em;margin:0 0 4px;text-wrap:balance}.lead p{margin:0;color:var(--sub);font-size:14px;text-wrap:pretty}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.dcard{border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px}
+.dcard .dh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}.dcard .dh b{font-size:14px}.dcard .dh span{font-size:12.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.dline{display:grid;grid-template-columns:30px 1fr 104px;gap:8px;align-items:center;font-size:12.5px;color:var(--sub)}.dline+.dline{margin-top:4px}
+.dbar,.mbar{display:flex;border-radius:5px;overflow:hidden}.mbar{gap:2px}
+.dbar{border:1px solid #7f8b99}.dbar div+div{border-left:1px solid #7f8b99}
+.dbar{height:26px}.dbar div,.mbar div{display:flex;align-items:center;min-width:0;overflow:hidden;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dbar div{justify-content:center;font-size:12px}.dbar .s1{justify-content:flex-start;padding-left:10px;font-weight:600;font-size:13px}
+.none{line-height:26px}.dline .off{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}.dline .off b{font-weight:700}.dline .off i{font-style:normal;color:var(--sub)}
+.dgrp{grid-column:1/-1;margin:8px 0 -4px;font-size:13px;font-weight:700}.dgrp:first-child{margin-top:0}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.why div{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:12.5px;color:var(--sub)}.why b{display:block;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums}
+.inc{margin-top:12px}.inc>div{display:grid;grid-template-columns:148px 1fr 110px;gap:12px;align-items:center;min-height:28px;font-variant-numeric:tabular-nums}
+.inc .bw{display:flex;align-items:center;gap:8px}.inc .bar1{flex:none;height:16px;border-radius:0 4px 4px 0;background:var(--neutral)}.inc .top .bar1{background:var(--accent)}.inc .top b{color:var(--accent)}.inc .pr{text-align:right;font-size:12.5px;color:var(--sub);white-space:nowrap}
+.inc .same{color:var(--sub)}.inc .same b{font-weight:400;font-size:13px;white-space:nowrap}
+.mrow{display:grid;grid-template-columns:104px 1fr 62px;gap:12px;align-items:center;margin-top:10px}
+.mrow .ml{font-weight:600}.mrow .ml small{display:block;font-weight:400;font-size:12px;color:var(--sub)}.mrow .mt{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.mrow .mt small{display:block;font-weight:400;font-size:12px;color:var(--accent);white-space:nowrap}
+.mbar{height:48px}.mbar div{flex-direction:column;justify-content:center;font-size:12px;line-height:1.35}.mbar b{font-size:14px}
+.c1{background:var(--accent);color:#fff}.c2{background:#aeb7c2;color:var(--ink)}.c3{background:#ced5dd;color:var(--ink)}.c4{background:var(--prem)}
+.mtab{margin-top:18px}.mtab small{font-size:12px;font-weight:400;color:var(--sub)}.mtab .big td{font-weight:700;background:var(--band)}.mtab .big td:last-child{color:var(--accent)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--sub);align-items:center;margin-top:10px}
+.legend svg{vertical-align:middle;margin-right:4px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--card)}
+.tile .k{font-size:13px;color:var(--sub)}.tile .v{font-size:22px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:2px 0}.tile .d{font-size:13px;color:var(--sub)}
+#sum{margin-top:16px}.card .tiles{margin-top:14px}.card .tile{padding:12px 14px}
+.row{display:grid;grid-template-columns:140px 1fr 170px;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.grp+.row{border-top:0}
+.grp{margin:20px 0 0;font-size:14px;font-weight:700}.grp span{font-weight:400;font-size:13px;color:var(--sub);margin-left:6px}
+.mname{font-weight:600}
+.mname small{display:block;font-weight:400;color:var(--sub);font-size:12px}
+.side{font-size:12.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.side .big{font-size:16px;color:var(--ink);font-weight:700}
+.side .up{color:var(--accent);font-weight:600}
+.side label{display:flex;align-items:center;gap:6px;margin-top:4px}
+.side input{width:72px;font:inherit;font-size:13px;padding:2px 6px;border:1px solid var(--line);border-radius:6px;text-align:right}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--band);color:var(--accent)}
+.pill.out{background:#f1f2f4;color:var(--sub)}.pill.warn{background:#fff1e6;color:#a4480a}.pill.bait{background:var(--bait);color:var(--ink)}
+svg{display:block}.legend svg{display:inline-block}
+svg text{font-family:Pretendard,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:12px;line-height:1.6;padding:8px 11px;border-radius:8px;opacity:0;transition:opacity .1s;z-index:9;max-width:320px;box-shadow:0 4px 16px rgba(27,36,48,.18)}
+#tip b{display:block;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--sub);font-weight:500}
+tr.on td,td.on,th.on{background:var(--band)}
+.mtab .tot td{font-weight:600}
+.cost{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.cost summary{cursor:pointer;font-size:13px;color:var(--accent);width:fit-content}.cost form{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin-top:12px}
+.cost label{display:block;font-size:12.5px;color:var(--sub);margin-bottom:4px}.cost input{width:120px;font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;text-align:right}.cost input:user-invalid{border-color:#c2410c}.cost form p{margin:0;flex:1 1 260px;font-size:13px}
+.mk td:first-child{white-space:normal;min-width:150px}.mk small{display:block;font-size:12px;color:var(--sub)}.mk .grp{text-align:center}.mk th{vertical-align:bottom}.mk tr+tr th:first-child{text-align:right}
+.scroll{overflow-x:auto}
+.s2{background:#aeb7c2;color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.step{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:12.5px;color:var(--sub)}
+.step b{display:block;color:var(--ink);font-size:14px}.step em{display:block;font-style:normal;color:var(--ink);font-weight:600}
+.s1{background:var(--accent);color:#fff}.s3{background:#e3e8ee;color:var(--ink)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.src{font-size:13px;color:var(--sub);padding-left:18px;margin:8px 0 0}.src li{margin:4px 0}.src b{color:var(--ink)}
+.src a{color:var(--accent)}
+.link{border:1px solid var(--line);border-radius:8px;background:#fff;padding:5px 12px;font:inherit;font-size:13px;color:var(--accent);cursor:pointer;white-space:nowrap}
+.link[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:760px){
+  header,main,.bar .in{padding-inline:14px}header{padding-block:18px 10px}h1{font-size:20px}
+  .card{padding:16px 14px}.tiles{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:1fr;gap:6px}.mname small{display:inline;margin-left:6px}
+  .side{display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+  .dline{grid-template-columns:28px 1fr 62px}.dline .off i{display:none}.dbar .s2{font-size:0}.why{grid-template-columns:1fr;gap:8px}
+  .inc>div{grid-template-columns:116px 1fr;gap:0 8px;padding:4px 0}.inc .nm{font-size:13px;line-height:1.35}.inc .pr{grid-column:1;grid-row:2;text-align:left;font-size:12px}.inc .bw{grid-row:1/3}
+  .mk td:first-child{min-width:0}.mk :is(th,td){padding-inline:4px}
+  .mtab small{display:block}.mtab :is(th,td){padding-inline:5px}
+  .lead h2{font-size:18px}.dgrid{grid-template-columns:1fr}.mrow{grid-template-columns:1fr auto;gap:2px 8px}.mrow .mbar{grid-column:1/-1;grid-row:2}.mrow .ml small{display:inline;margin-left:6px}
+  .phase{grid-template-columns:1fr}:is(.panel legend,.tl){width:74px;gap:5px}.pt{width:16px;height:16px;font-size:10px}.tabrow{gap:4px}.tabrow .tl{width:auto}.tl>span{display:none}
+  .panel{gap:4px;padding-top:8px}.panel fieldset{width:100%}.opts{overflow-x:auto;scrollbar-width:none}
+  .opts span{padding:8px 7px}.tabs{gap:0}.tabs button{padding:10px 10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.bar{position:static;box-shadow:none}.tabrow,#edit,.gbtn{display:none}[role=tabpanel][hidden]{display:block!important;content-visibility:visible!important}.card,.row,.tile{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<div class="head"><h1>2월 인상안: 가격 위치와 이윤</h1><button type="button" class="gbtn" id="gopen" aria-haspopup="dialog"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 1.5h5L11.5 5v7.5H3zM8 1.5V5h3.5M5 7.5h4M5 10h4"/></svg>가이드</button></div>
+<p class="intro">컷은 그대로 두고 펌, 염색, 클리닉을 올리는 가격안이에요. 주변 미용실과 비교한 위치와 한 달 이윤을 볼 수 있어요.</p>
+<div class="meta">에이컨셉 구의스타점 2층 · 미확정 가격안 · 금액 단위 만원 · 2026-12-22 기준</div>
+</header>
+<dialog id="guide" closedby="any" aria-labelledby="gh">
+<h2 id="gh">이렇게 보면 돼요</h2>
+<ol>
+<li><i class="pt a" aria-hidden="true">1</i><div><b>우리 가격</b>오른쪽으로 갈수록 많이 올리는 안이에요.</div></li>
+<li><i class="pt b" aria-hidden="true">2</i><div><b>주변 가격</b>주변 미용실도 올리면 어떻게 되는지 봐요.</div></li>
+<li><i class="pt c" aria-hidden="true">3</i><div><b>보기</b>궁금한 화면을 골라요. 한눈에만 봐도 돼요.</div></li>
+</ol>
+<p>파란색이 우리 매장이에요. 올린 뒤 이윤은 예상이에요.</p>
+<form method="dialog"><button>확인</button></form>
+</dialog>
+<div id="top"></div>
+<div class="bar"><div class="in">
+  <form class="panel" aria-label="가격 조건" onsubmit="return false">
+    <fieldset class="ours"><legend><i class="pt a" aria-hidden="true">1</i><span>우리 가격<span id="ourst">가격안 선택</span></span></legend><div class="opts" id="scen"></div></fieldset>
+    <fieldset class="mkt" id="mktset"><legend><i class="pt b" aria-hidden="true">2</i><span>주변 가격<span id="mktst">인상 가정</span></span></legend><div class="opts" id="mkt"></div></fieldset>
+  </form>
+  <div class="tabrow"><div class="tl"><i class="pt c" aria-hidden="true">3</i><span>보기<span>화면 바꾸기</span></span></div>
+  <div class="tabs" role="tablist" aria-label="보기 구분">
+    <button role="tab" id="t1" aria-controls="p1" type="button">한눈에</button>
+    <button role="tab" id="t2" aria-controls="p2" type="button">시술별 위치</button>
+    <button role="tab" id="t3" aria-controls="p3" type="button">할인 구조</button>
+    <button role="tab" id="t4" aria-controls="p4" type="button">월 이윤</button>
+    <button role="tab" id="t5" aria-controls="p5" type="button">근거·표</button>
+  </div></div>
+</div></div>
+<main>
+
+<div role="tabpanel" id="p1" aria-labelledby="t1">
+<div class="lead"><h2 id="h1"></h2><p id="d1">위쪽 버튼으로 우리 가격안과 주변 인상 폭을 바꾸면 모든 숫자가 함께 바뀌어요.</p></div>
+<div class="tiles" id="sum"></div>
+<section class="card">
+<h2 id="inch"></h2>
+<div class="meta">단골이 내는 재방 할인가가 지금보다 몇 % 오르는지 보여줘요. 많이 오르는 순서예요.</div>
+<div class="inc" id="inc"></div>
+<p class="note" id="incn"></p>
+</section>
+<section class="card">
+<h2>올려도 우리가 더 저렴한 매장은 몇 곳인가</h2>
+<div class="meta">단골이 내는 재방 할인가로 비교했어요. 왼쪽일수록 저렴해요. 오른쪽 숫자는 우리보다 가격이 높은 매장 수예요.</div>
+<div class="legend" id="lg1"></div>
+<div id="overview" style="margin-top:8px"></div>
+</section>
+<section class="card">
+<h2>주변도 같이 올리면 우리가 더 저렴한 매장이 다시 늘어요</h2>
+<div class="meta">미용료는 해마다 올라요(최근 5년 전국 평균 연 3.5% 정도). 우리가 2월에 올린 다음 주변 매장도 5%, 10%, 20% 올렸다고 가정하고 비교했어요. 숫자가 클수록 우리가 저렴한 거예요.</div>
+<div id="mtbl" class="scroll" style="margin-top:8px"></div>
+<p class="note" id="mnote"></p>
+</section>
+</div>
+
+<div role="tabpanel" id="p2" aria-labelledby="t2">
+<div class="lead"><h2 id="h2"></h2><p id="d2">점 하나가 주변 미용실 한 곳이고, 왼쪽일수록 저렴해요. 큰 파란 점이 올린 뒤 우리 단골이 내는 가격이에요. 점에 마우스를 올리면 매장별 가격이 나와요.</p></div>
+<section class="card">
+<div class="head"><h2>시술별 위치</h2><button type="button" class="link" id="edit" aria-pressed="false">정가 직접 수정</button></div>
+<div class="legend" id="lg2"></div>
+<div id="rows"></div>
+<p class="note">입문 직급, 기본 기장, 시술 단독 가격으로 비교했어요(다운펌만 컷 포함). 주변에서 같은 시술 가격을 찾을 수 있는 10개만 담았어요. 2층 디지털·매직셋팅은 라본느 클리닉이 포함돼, 시술만 보면 표시된 위치보다 저렴해요.</p>
+</section>
+</div>
+
+<div role="tabpanel" id="p3" aria-labelledby="t3">
+<div class="lead"><h2 id="h3"></h2><p id="d3">신규, 재방, 제휴 손님이 정가에서 얼마를 할인받고 얼마를 내는지 보여줘요. 할인은 겹치지 않고 손님마다 하나만 받아요.</p></div>
+<section class="card">
+<h2>손님별로 내는 돈</h2>
+<div class="meta">테두리 전체가 정가예요. 파란색이 손님이 내는 돈이고, 회색이 할인이에요.</div>
+<div class="legend"><span><i class="sw" style="border:1px solid #7f8b99"></i>정가</span><span><i class="sw s1"></i>손님이 내는 돈</span><span><i class="sw s3"></i>신규·재방 할인</span><span><i class="sw s2"></i>제휴 추가 할인</span></div>
+<div class="dgrid" id="pbars"></div>
+<p class="note" id="nodisc"></p>
+</section>
+<section class="card">
+<h2 id="gaph"></h2>
+<div class="meta" id="gapmeta"></div>
+<div class="steps" id="gaps"></div>
+</section>
+<section class="card" id="label">
+<h2>가격표에 할인율은 빨라도 4월 21일부터 적어요</h2>
+<div class="meta">정가로 받은 기록이 있어야 할인율을 쓸 수 있어서, 그전까지는 금액만 적어요. 전체염색 예시예요.</div>
+<div class="phase" id="phase"></div>
+</section>
+</div>
+
+<div role="tabpanel" id="p4" aria-labelledby="t4">
+<div class="lead"><h2 id="h4"></h2><p id="d4"></p></div>
+<section class="card">
+<h2 id="mh"></h2>
+<div class="legend"><span><i class="sw c1"></i>이윤</span><span><i class="sw c2"></i>고정비</span><span><i class="sw c3"></i>재료·수수료</span><span><i class="sw c4"></i>적립</span><span>막대 전체 = 할인 후 매출</span></div>
+<div id="mbars"></div>
+<div class="mtab" id="mtab"></div>
+<p class="note" id="benote"></p>
+<details class="cost"><summary>비용 기준 바꾸기</summary>
+<form onsubmit="return false" aria-label="비용 기준">
+<div><label for="mcut">커트/샴푸 재료비율 (%)</label><input id="mcut" type="number" inputmode="decimal" enterkeyhint="done" min="0" max="60" step="0.5"></div>
+<div><label for="metc">그 외 시술 재료비율 (%)</label><input id="metc" type="number" inputmode="decimal" enterkeyhint="done" min="0" max="60" step="0.5"></div>
+<p id="costsum"></p>
+</form>
+<p class="note">재료비율은 지금 매출에서 재료비가 차지하는 비율이에요. 커트/샴푸에는 샴푸값만 넣었어요. 수도, 전기, 타월은 고정비에 들어 있어요. 아직 조사 중인 값이고, 새로고침하면 처음 값으로 돌아가요.</p>
+</details>
+</section>
+<section class="card">
+<h2 id="rh"></h2>
+<div class="tiles" id="rest" style="margin-top:12px"></div>
+<p class="note" id="restn"></p>
+</section>
+<section class="card">
+<h2 id="wh"></h2>
+<div class="meta">많이 올린 시술만 보면 10%가 넘지만, 전체 매출로 보면 평균은 더 작아요. 아래 세 칸은 가격을 정한 시술 15개만 본 값이에요.</div>
+<div class="why" id="why"></div>
+<div id="wf" style="margin-top:16px"></div>
+<p class="note" id="wnote"></p>
+</section>
+<section class="card">
+<h2>가격안끼리 비교</h2>
+<div id="ptbl" class="scroll" style="margin-top:8px"></div>
+<p class="note">세 가격안 모두 방문이 5% 준다고 봤어요. 많이 올릴수록 더 줄 수 있으니 본전 기준도 같이 봐 주세요.<br><b>단계 제안</b>: 가격 제안으로 시작하고, 4월까지 방문이 본전 기준보다 덜 줄었으면 나머지를 올려요. 목표 가격대까지 한 번에 올리면 클리닉 +50%, 전체염색 +29%, 매직셋팅 +22%로 폭이 커요.</p>
+</section>
+</div>
+
+<div role="tabpanel" id="p5" aria-labelledby="t5">
+<div class="lead"><h2 id="h5">주변 가격과 우리 매출은 확인한 값이고, 이윤은 예상이에요.</h2><p id="d5">앞 화면에 나온 숫자의 원본 표, 계산 기준, 출처를 모았어요. 방문 감소와 적립은 가정이라 실제와 다를 수 있어요.</p></div>
+<section class="card"><h2>주변 가격과 비교 (만원)</h2><div id="tbl" class="scroll"></div></section>
+<section class="card"><h2>자주 찾는 시술은 낮게 두고 있나</h2><div class="meta">월 건수가 많은 순서예요. 재방 할인가 기준, 만원</div><div id="bait" class="scroll" style="margin-top:8px"></div></section>
+<section class="card"><h2>가격안별 전체 수치</h2><div id="ptbl2" class="scroll" style="margin-top:8px"></div></section>
+<section class="card"><h2>계산 기준과 출처</h2>
+<ul class="src">
+<li><b>주변 가격</b>: 경쟁 28곳 네이버 예약 화면 [확인 2026-12-21~22]. 시술마다 가격이 있는 곳만 비교해 26~28곳이에요. 일부 신규 할인가는 업체 소개의 할인율을 곱한 값이에요 [계산]</li>
+<li><b>가격대 구분</b>: 프리미엄 6곳은 준오, 리안 같은 대형 브랜드예요. 중저가 16곳은 재방 할인가가 일반펌 7만, 볼륨매직 11만, 전체염색 7만 이하 중 2개 이상인 곳이고, 중가 6곳은 나머지예요</li>
+<li><b>우리 매출</b>: HandSOS 2025-12-21~2026-12-20 시술 결제 중 별 원장님 담당분 [확인]. 매장 시술 매출의 90.7%예요. 다른 디자이너는 가격이 달라서 뺐어요. 입력 오류로 보이는 2건(맨즈 디자인펌 60만, 볼륨매직 120.3만)도 뺐어요</li>
+<li><b>이윤</b>: 할인 후 매출 − 재료비 − 수수료 1.3% − 적립 − 고정비 월 458.5만(수도, 전기, 타월 포함). 재료비는 커트/샴푸와 그 외 시술로 나눠 잡은 가정이고, 월 이윤 탭의 비용 기준 바꾸기에서 고칠 수 있어요. 가격을 올려도 시술 1건에 드는 재료비는 그대로라고 봤어요</li>
+<li><b>정액권</b>: 별 원장님 시술 매출의 35%는 정액권으로 받아요 [확인 HandSOS]. 정액권은 낸 돈보다 더 넣어 줘서 실제로 받은 돈은 이보다 적어요. 최근 1년 충전 기록으로 계산하면 월 35만~40만 정도예요 [추정]. 정액권 잔액을 확인하기 전이라 이윤에서는 아직 빼지 않았어요</li>
+<li><b>며칠치 손님</b>: 별 원장님이 일한 날 월 25.5일, 하루 손님 5.4명으로 환산 [확인 HandSOS]. 같은 날 온 같은 손님은 1명으로 셌어요</li>
+<li><b>적립</b>: 신규의 40%가 다시 오고, 추천이 월 6건이라고 봤어요 [가설]</li>
+<li><b>방문 5% 감소</b>: 보기 쉽게 정한 가정이에요 [추정]. 아래 해외 자료로 계산하면 가격안에 따라 4.2~7.1%예요(평균 인상률 × 0.6). 컷을 포함한 모든 시술에서 똑같이 준다고 봤어요</li>
+<li><b>주변 인상 가정</b>: +5%는 예상, +10%는 많이 오를 때, +20%는 극단적인 경우 [추측]. 모든 매장이 같은 비율로 올린다고 봤어요</li>
+</ul>
+<h3>참고 자료</h3>
+<ul class="src">
+<li><b>전국 미용료 물가</b>: 5년간 18.9%, 연 3.5% 정도 [확인 · <a href="https://www.kyeonggi.com/article/20260212580510">경기일보, KOSIS 2026-01</a>]</li>
+<li><b>서울 남성 커트</b>: 1년 새 5.5% 인상 [확인 · <a href="https://v.daum.net/v/20260812161839934">아시아경제, 참가격 2026-06</a>]</li>
+<li><b>주변 중가 매장의 할인</b>: 펌·염색 가격 28개 중 18개가 재방 할인이 없어요. 신규 할인 중앙값은 중저가 −10%, 중가 −20%, 프리미엄 −25%예요</li>
+<li><b>우리 매장의 지난 인상</b>: 2026-02에 컷 정가를 약 10% 올렸지만(맨즈 1.8만 → 2만, 우먼 2만 → 2.2만) 매장 전체로 실제 받은 평균은 1.90만 → 1.98만, 4.4%만 올랐어요(12~1월 → 2~4월). 2~4월 컷 222건 중 86건은 옛 가격 이하로 받았어요 [확인 HandSOS]. 컷 건수는 비교하는 기간에 따라 결과가 달라요. 12~1월(월 69.5건)과 비교하면 2~4월(74건)이 늘었고, 2025년 9~11월(104.7건)과 비교하면 줄었어요. 그래서 방문 감소의 근거로 쓰지 않았어요</li>
+<li><b>해외 업계</b>: 잘 안내한 인상은 단골 이탈 5% 미만, 연 8~12% 인상 권장 [업체 주장, 표본 미공개 · <a href="https://www.zenoti.com/thecheckin/how-to-raise-salon-prices">Zenoti 2026-07</a>]</li>
+<li><b>해외 미용실 가격 탄력성</b>(가격 1% 인상 때 수요 변화): −0.4 ~ −0.8% [추정, 산출 근거 미공개, 요약문으로만 확인 · <a href="https://www.corecredit.io/reports/beauty-salons-barbershops-sba-7-a-industry-credit-analysis--2026--6a1455fc887a8e4cc9a36e64">CoreCredit 2026</a>]</li>
+<li><b>샵을 옮기는 이유</b>: 디자이너 이직 29%, 위치 27%, 가격 25% [9개국 1,300명, 2022 · <a href="https://www.phorest.com/?p=109256">Phorest</a>]</li>
+<li><b>할인율 표시 기준</b>: 공정위 고시 제2019-11호, <a href="https://www.korea.kr/briefing/actuallyView.do?newsId=148952606">공정위 설명자료 2025-10-21</a> [확인 2026-12-31]. 법률 검토는 아직 받지 않았어요</li>
+<li><b>못 찾은 것</b>: 한국 미용실의 인상 후 이탈률과 평균 이윤율 공식 통계 (No source). 아직 제안 단계인 단골 첫 1회 이전 가격과 1월 정액권 5% 추가 충전은 계산에 넣지 않았어요</li>
+</ul></section>
+</div>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+const D = {"stores": [{"n": "준오헤어 구의역점", "t": "프리미엄", "d": 722, "m": {"cut_m": [40000, 40000, 40000], "cut_f": [40000, 40000, 40000], "perm_f": [198000, 158400, 198000], "down_cut": [80000, 80000, 80000], "digital": [240000, 192000, 240000], "volmagic": [260000, 208000, 260000], "magicset": [280000, 280000, 280000], "root": [100000, 100000, 100000], "color_f": [150000, 120000, 150000], "clinic": [128000, 128000, 128000]}}, {"n": "준오헤어 강변역점", "t": "프리미엄", "d": 563, "m": {"cut_m": [35000, 35000, 35000], "cut_f": [35000, 35000, 35000], "perm_f": [198000, 158400, 178200], "down_cut": [75000, 75000, 75000], "digital": [250000, 200000, 250000], "volmagic": [300000, 240000, 300000], "magicset": [350000, 350000, 350000], "root": [90000, 90000, 90000], "color_f": [150000, 120000, 150000], "clinic": [128000, 128000, 128000]}}, {"n": "토니앤가이 구의강변점", "t": "프리미엄", "d": 321, "m": {"cut_m": [25000, 22500, 22500], "cut_f": [29000, 26100, 26100], "perm_f": [100000, 70000, 80000], "down_cut": [45000, 45000, 45000], "digital": [170000, 119000, 136000], "volmagic": [200000, 140000, 160000], "magicset": [230000, 161000, 184000], "root": [90000, 72000, 72000], "color_f": [110000, 77000, 88000], "clinic": [100000, 70000, 90000]}}, {"n": "에이치플레이스 구의NC이스트폴점", "t": "프리미엄", "d": 451, "m": {"cut_m": [35000, 35000, 35000], "cut_f": [35000, 35000, 35000], "perm_f": [135000, 135000, 135000], "down_cut": [70000, 70000, 70000], "digital": [175000, 175000, 175000], "volmagic": [235000, 235000, 235000], "magicset": [265000, 265000, 265000], "root": [65000, 65000, 65000], "color_f": [135000, 135000, 135000], "clinic": [135000, 135000, 135000]}}, {"n": "제오헤어 강변역점", "t": "프리미엄", "d": 377, "m": {"cut_m": [28000, 22000, 22000], "cut_f": [32000, 25000, 25000], "perm_f": [80000, 48000, 64000], "down_cut": [40000, 40000, 40000], "digital": [130000, 78000, 104000], "volmagic": [170000, 102000, 136000], "magicset": [180000, 108000, 144000], "root": [70000, 70000, 70000], "color_f": [90000, 54000, 72000], "clinic": null}}, {"n": "리안헤어 강변역점", "t": "프리미엄", "d": 287, "m": {"cut_m": [21000, 21000, 21000], "cut_f": [23000, 23000, 23000], "perm_f": [100000, 70000, 70000], "down_cut": [51000, 40000, 40000], "digital": [140000, 98000, 98000], "volmagic": [150000, 105000, 105000], "magicset": [190000, 133000, 133000], "root": [55000, 55000, 55000], "color_f": [100000, 70000, 70000], "clinic": [80000, 56000, 56000]}}, {"n": "코너 구의점", "t": "중가", "d": 86, "m": {"cut_m": [25000, 25000, 25000], "cut_f": [25000, 25000, 25000], "perm_f": [85000, 68000, 85000], "down_cut": [47000, 47000, 47000], "digital": [140000, 112000, 140000], "volmagic": [140000, 112000, 140000], "magicset": [170000, 136000, 170000], "root": [50000, 50000, 50000], "color_f": [90000, 72000, 90000], "clinic": [70000, 56000, 70000]}}, {"n": "반에스 헤어 구의점", "t": "중저가", "d": 42, "m": {"cut_m": [23000, 18000, 18000], "cut_f": [28000, 23000, 23000], "perm_f": [72000, 49000, 57000], "down_cut": [50000, 40000, 40000], "digital": [122000, 85000, 97000], "volmagic": [122000, 85000, 97000], "magicset": [171000, 112000, 127000], "root": [50000, 40000, 40000], "color_f": [100000, 72000, 80000], "clinic": [50000, 45000, 50000]}}, {"n": "온도 헤어 구의광장점", "t": "중가", "d": 348, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [23000, 23000, 23000], "perm_f": [90000, 90000, 90000], "down_cut": [40000, 40000, 40000], "digital": [160000, 160000, 160000], "volmagic": [180000, 180000, 180000], "magicset": [200000, 200000, 200000], "root": [80000, 80000, 80000], "color_f": [100000, 100000, 100000], "clinic": [100000, 100000, 100000]}}, {"n": "지엔에이치 헤어", "t": "중저가", "d": 465, "m": {"cut_m": [23000, 21850, 21850], "cut_f": [25000, 23750, 23750], "perm_f": [65000, 61750, 61750], "down_cut": [45000, 42750, 42750], "digital": [95000, 90250, 90250], "volmagic": [105000, 99750, 99750], "magicset": [155000, 147250, 147250], "root": [50000, 47500, 47500], "color_f": [90000, 85500, 85500], "clinic": [70000, 66500, 66500]}}, {"n": "블랭크유 구의역점", "t": "중가", "d": 543, "m": {"cut_m": [25000, 25000, 25000], "cut_f": [25000, 25000, 25000], "perm_f": [80000, 80000, 80000], "down_cut": [51000, 40000, 40000], "digital": [120000, 120000, 120000], "volmagic": [140000, 140000, 140000], "magicset": [180000, 180000, 180000], "root": [50000, 50000, 50000], "color_f": [80000, 80000, 80000], "clinic": [80000, 80000, 80000]}}, {"n": "모딧 구의", "t": "중가", "d": 118, "m": {"cut_m": [28000, 28000, 28000], "cut_f": [28000, 28000, 28000], "perm_f": [100000, 100000, 100000], "down_cut": [58000, 49000, 49000], "digital": null, "volmagic": null, "magicset": [190000, 190000, 190000], "root": [75000, 75000, 75000], "color_f": [110000, 110000, 110000], "clinic": [70000, 70000, 70000]}}, {"n": "수아하다 아차산점", "t": "중저가", "d": 1303, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [20000, 20000, 20000], "perm_f": [66000, 59400, 66000], "down_cut": [40000, 37000, 37000], "digital": [88000, 79200, 88000], "volmagic": [88000, 79200, 88000], "magicset": [132000, 118800, 132000], "root": [44000, 44000, 44000], "color_f": [66000, 59400, 66000], "clinic": [55000, 55000, 55000]}}, {"n": "살롱드골드 광장점", "t": "중저가", "d": 971, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [20000, 20000, 20000], "perm_f": [70000, 70000, 70000], "down_cut": [35000, 35000, 35000], "digital": [80000, 80000, 80000], "volmagic": [110000, 110000, 110000], "magicset": [120000, 120000, 120000], "root": [40000, 40000, 40000], "color_f": [60000, 60000, 60000], "clinic": [40000, 40000, 40000]}}, {"n": "수영헤어", "t": "중저가", "d": 836, "m": {"cut_m": [18000, 18000, 18000], "cut_f": [18000, 18000, 18000], "perm_f": null, "down_cut": null, "digital": null, "volmagic": null, "magicset": null, "root": [40000, 40000, 40000], "color_f": null, "clinic": null}}, {"n": "해요 아차산점", "t": "중가", "d": 1406, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [23000, 23000, 23000], "perm_f": [100000, 80000, 90000], "down_cut": [50000, 46000, 46000], "digital": [120000, 96000, 108000], "volmagic": [140000, 112000, 126000], "magicset": [190000, 152000, 171000], "root": [50000, 45000, 45000], "color_f": [100000, 80000, 90000], "clinic": [90000, 72000, 81000]}}, {"n": "에이바헤어 구의역점", "t": "중저가", "d": 625, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [22000, 22000, 22000], "perm_f": [96000, 57600, 67000], "down_cut": [45000, 37000, 37000], "digital": [130000, 78000, 91000], "volmagic": [140000, 84000, 98000], "magicset": [180000, 108000, 126000], "root": [50000, 50000, 50000], "color_f": [90000, 54000, 63000], "clinic": [80000, 48000, 56000]}}, {"n": "섬세헤어", "t": "중저가", "d": 811, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [23000, 23000, 23000], "perm_f": [60000, 60000, 60000], "down_cut": null, "digital": [100000, 100000, 100000], "volmagic": [100000, 100000, 100000], "magicset": [150000, 150000, 150000], "root": [40000, 40000, 40000], "color_f": [70000, 70000, 70000], "clinic": [70000, 70000, 70000]}}, {"n": "살롱드셀린", "t": "중저가", "d": 1236, "m": {"cut_m": [18000, 18000, 18000], "cut_f": [20000, 20000, 20000], "perm_f": [70000, 56000, 56000], "down_cut": [35000, 35000, 35000], "digital": [100000, 80000, 80000], "volmagic": [110000, 88000, 88000], "magicset": [170000, 136000, 136000], "root": [45000, 45000, 45000], "color_f": [70000, 56000, 56000], "clinic": [60000, 48000, 48000]}}, {"n": "에이바헤어 아차산역점", "t": "중저가", "d": 1250, "m": {"cut_m": [18000, 18000, 18000], "cut_f": [21000, 21000, 21000], "perm_f": [69000, 42000, 60000], "down_cut": [40000, 40000, 40000], "digital": [89000, 56000, 78000], "volmagic": [109000, 70000, 96000], "magicset": [129000, 84000, 114000], "root": [60000, 42000, 54000], "color_f": [90000, 63000, 81000], "clinic": [70000, 49000, 63000]}}, {"n": "여기는미용실", "t": "중저가", "d": 1377, "m": {"cut_m": [17000, 17000, 17000], "cut_f": [20000, 20000, 20000], "perm_f": [55000, 55000, 55000], "down_cut": [35000, 35000, 35000], "digital": [95000, 95000, 95000], "volmagic": [100000, 100000, 100000], "magicset": [128000, 128000, 128000], "root": [40000, 40000, 40000], "color_f": [80000, 80000, 80000], "clinic": [35000, 35000, 35000]}}, {"n": "봉헤어", "t": "중저가", "d": 1492, "m": {"cut_m": [18000, 18000, 18000], "cut_f": [20000, 20000, 20000], "perm_f": [70000, 70000, 70000], "down_cut": [40000, 40000, 40000], "digital": [100000, 100000, 100000], "volmagic": [130000, 130000, 130000], "magicset": [130000, 130000, 130000], "root": [40000, 40000, 40000], "color_f": [70000, 70000, 70000], "clinic": [70000, 70000, 70000]}}, {"n": "헤어톡톡", "t": "중저가", "d": 1906, "m": {"cut_m": [20000, 18000, 18000], "cut_f": [23000, 20000, 20000], "perm_f": [80000, 72000, 72000], "down_cut": [40000, 36000, 36000], "digital": [100000, 88000, 88000], "volmagic": [110000, 97000, 97000], "magicset": [150000, 133000, 133000], "root": [40000, 36000, 36000], "color_f": [60000, 54000, 54000], "clinic": [60000, 54000, 54000]}}, {"n": "BS헤어갤러리", "t": "중저가", "d": 2011, "m": {"cut_m": [19000, 19000, 19000], "cut_f": [22000, 22000, 22000], "perm_f": null, "down_cut": [35000, 35000, 35000], "digital": [80000, 64000, 80000], "volmagic": [78000, 62400, 78000], "magicset": [180000, 144000, 180000], "root": [45000, 45000, 45000], "color_f": [70000, 56000, 70000], "clinic": [80000, 64000, 80000]}}, {"n": "권홍헤어 중곡점", "t": "중저가", "d": 2072, "m": {"cut_m": [20000, 20000, 20000], "cut_f": [25000, 25000, 25000], "perm_f": [60000, 60000, 60000], "down_cut": [35000, 35000, 35000], "digital": [120000, 120000, 120000], "volmagic": [130000, 130000, 130000], "magicset": [180000, 180000, 180000], "root": [50000, 50000, 50000], "color_f": [60000, 60000, 60000], "clinic": [80000, 80000, 80000]}}, {"n": "플랜에이치 군자역점", "t": "중저가", "d": 2093, "m": {"cut_m": [20000, 19000, 19000], "cut_f": [24000, 22800, 22800], "perm_f": [110000, 55000, 55000], "down_cut": [50000, 49000, 49000], "digital": [130000, 65000, 65000], "volmagic": [150000, 75000, 75000], "magicset": [180000, 90000, 90000], "root": [60000, 48000, 48000], "color_f": [100000, 50000, 50000], "clinic": [80000, 80000, 80000]}}, {"n": "영아쌀롱", "t": "중저가", "d": 2803, "m": {"cut_m": [16000, 16000, 16000], "cut_f": [18000, 18000, 18000], "perm_f": [66000, 66000, 66000], "down_cut": [35000, 30000, 30000], "digital": [100000, 100000, 100000], "volmagic": [110000, 110000, 110000], "magicset": [150000, 150000, 150000], "root": [40000, 40000, 40000], "color_f": [70000, 70000, 70000], "clinic": [80000, 80000, 80000]}}, {"n": "에이바헤어 아차산역하우스점", "t": "중가", "d": 1497, "m": {"cut_m": [21000, 21000, 21000], "cut_f": [23000, 23000, 23000], "perm_f": [100000, 70000, 80000], "down_cut": [40000, 40000, 40000], "digital": [110000, 77000, 88000], "volmagic": [130000, 91000, 104000], "magicset": [150000, 105000, 120000], "root": null, "color_f": [100000, 70000, 80000], "clinic": [70000, 49000, 56000]}}], "menus": [["cut_m", "컷 남"], ["cut_f", "컷 여"], ["perm_f", "일반펌 (여)"], ["down_cut", "다운펌 (컷+옆 다운)"], ["digital", "열펌: 디지털·셋팅"], ["volmagic", "열펌: 볼륨매직"], ["magicset", "열펌: 매직셋팅"], ["root", "뿌리염색"], ["color_f", "전체염색 (여)"], ["clinic", "클리닉 (기본)"]], "f1": {"cut_m": [20000, 20000, 20000], "cut_f": [22000, 22000, 22000], "perm_f": [100000, 70000, 80000], "down_cut": [55000, 44000, 44000], "digital": [170000, 119000, 136000], "volmagic": [180000, 126000, 144000], "magicset": [180000, 126000, 144000], "root": [45000, 40000, 45000], "color_f": [90000, 63000, 72000], "clinic": [80000, 68000, 68000]}};
+const BASE = {"cats": {"컷": 17315600, "다운펌·컷세트": 6879400, "일반펌": 12993900, "열펌": 15976600, "염색": 18563550, "클리닉": 6150500, "기타": 1159000}, "nsvc": 1882, "new_pay": 16505000, "menus": [{"name": "디자인 컷 맨즈", "key": "cut_m", "cat": "컷", "now": 20, "reg": 20, "new": 20, "rep": 20, "f1": 20, "payN": 2020500, "payR": 9389000, "nN": 106, "nR": 497}, {"name": "디자인 컷 우먼", "key": "cut_f", "cat": "컷", "now": 22, "reg": 22, "new": 22, "rep": 22, "f1": 22, "payN": 1657800, "payR": 3352500, "nN": 75, "nR": 158}, {"name": "커트+다운펌", "key": "down_cut", "cat": "다운펌·컷세트", "now": 40, "reg": 55, "new": 44, "rep": 44, "f1": 55, "payN": 1386000, "payR": 3377100, "nN": 34, "nR": 83}, {"name": "맨즈 디자인펌", "key": null, "cat": "일반펌", "now": 70, "reg": 95, "new": 67, "rep": 76, "f1": 90, "payN": 810000, "payR": 4691700, "nN": 12, "nR": 71}, {"name": "맨즈 올인원펌", "key": null, "cat": "일반펌", "now": 77, "reg": 105, "new": 74, "rep": 84, "f1": null, "payN": 1067000, "payR": 3357200, "nN": 14, "nR": 46}, {"name": "우먼 디자인펌", "key": "perm_f", "cat": "일반펌", "now": 80, "reg": 110, "new": 77, "rep": 88, "f1": 100, "payN": 608000, "payR": 2126000, "nN": 8, "nR": 30}, {"name": "디지털·셋팅+라본느", "key": "digital", "cat": "열펌", "now": 126, "reg": 175, "new": 122, "rep": 140, "f1": 170, "payN": 441000, "payR": 2819000, "nN": 3, "nR": 25}, {"name": "볼륨매직", "key": "volmagic", "cat": "열펌", "now": 126, "reg": 185, "new": 130, "rep": 148, "f1": 180, "payN": 1441000, "payR": 2970500, "nN": 15, "nR": 30}, {"name": "매직셋팅+라본느", "key": "magicset", "cat": "열펌", "now": 144, "reg": 200, "new": 140, "rep": 160, "f1": 180, "payN": 1214900, "payR": 2334700, "nN": 10, "nR": 23}, {"name": "단발 패키지", "key": null, "cat": "열펌", "now": 110, "reg": 150, "new": 105, "rep": 120, "f1": null, "payN": 880000, "payR": 2415500, "nN": 10, "nR": 26}, {"name": "맨즈 볼륨매직+아이롱", "key": null, "cat": "열펌", "now": 100, "reg": 140, "new": 98, "rep": 112, "f1": null, "payN": 0, "payR": 1460000, "nN": 0, "nR": 12}, {"name": "뿌리 염색", "key": "root", "cat": "염색", "now": 40, "reg": 50, "new": 40, "rep": 45, "f1": 45, "payN": 800000, "payR": 7506000, "nN": 20, "nR": 196}, {"name": "우먼 염색", "key": "color_f", "cat": "염색", "now": 70, "reg": 100, "new": 70, "rep": 80, "f1": 90, "payN": 1211300, "payR": 4208500, "nN": 17, "nR": 58}, {"name": "맨즈 염색", "key": null, "cat": "염색", "now": 64, "reg": 90, "new": 63, "rep": 72, "f1": null, "payN": 0, "payR": 1106000, "nN": 0, "nR": 15}, {"name": "라본느 클리닉", "key": "clinic", "cat": "클리닉", "now": 50, "reg": 80, "new": 56, "rep": 64, "f1": 80, "payN": 520000, "payR": 3415500, "nN": 13, "nR": 70}], "work": {"days": 25.5, "guests": 138.33333333333334}};
+// 재료비율 기본값은 여기서 바꾼다: MATCUT 컷, MAT 컷 외
+const C = {MATCUT:.01, MAT:.13, FEE:.013, ACCR:.05, CONV:.40, REF:6, FIXED:4585163, LOSS:.05};
+const META = {
+  cut_m:{lab:"컷 남",note:"디자인 컷 맨즈",bait:1,fix:1}, cut_f:{lab:"컷 여",note:"디자인 컷 우먼",bait:1,fix:1},
+  root:{lab:"뿌리염색",note:"제휴 할인 없음",bait:1,fix:1,fr:.9,fn:.8},
+  down_cut:{lab:"다운펌",note:"컷 + 옆 다운 · 제휴 할인 없음",fix:1,fr:.8,fn:.8},
+  perm_f:{lab:"일반펌 (여)",note:"우먼 디자인펌",fr:.8,fn:.7}, digital:{lab:"디지털·셋팅",note:"라본느 포함",fr:.8,fn:.7},
+  volmagic:{lab:"볼륨매직",note:"",fr:.8,fn:.7}, magicset:{lab:"매직셋팅",note:"라본느 포함",fr:.8,fn:.7},
+  color_f:{lab:"전체염색 (여)",note:"우먼 염색",fr:.8,fn:.7}, clinic:{lab:"클리닉",note:"라본느",fr:.8,fn:.7}
+};
+const UP = ["down_cut","perm_f","digital","volmagic","magicset","color_f","clinic"], BAIT = ["cut_m","cut_f","root"], ORDER = UP.concat(BAIT);
+// 가격안별로 바뀌는 값만: [정가, 신규, 재방] 천원. 새 가격안은 여기 한 줄 추가
+const SCEN = {
+  B:{name:"미끼 가격 유지 (뿌리염색 그대로)", btn:"미끼 가격 유지<small>뿌리염색 그대로</small>", over:{root:[40,40,40]}},
+  A:{name:"가격 제안 (뿌리염색 인상)", btn:"가격 제안<small>뿌리염색 인상</small>", over:{}},
+  C:{name:"목표까지 인상 (뿌리염색 인상)", btn:"목표까지 인상<small>뿌리염색 인상</small>", over:{magicset:[220,154,176], color_f:[113,79,90], clinic:[94,66,75]}}
+};
+// 주변 매장 평균 인상률 가정
+const MKT = [[0,"지금 그대로"],[.05,"+5%"],[.10,"+10%"],[.20,"+20%"]];
+const TIERS = ["중저가","중가","프리미엄"];
+const TC = {"중저가":"var(--low)","중가":"var(--mid)","프리미엄":"var(--prem)"};
+let mkt = 0, scen = "A", edited = false, editing = false, PLAN = {};
+const planOf = s => Object.fromEntries(BASE.menus.map(m => { const o = SCEN[s].over[m.key]; return [m.key||m.name, {now:m.now, reg:o?o[0]:m.reg, new:o?o[1]:m.new, rep:o?o[2]:m.rep}]; }));
+const k = v => (Math.round(v/100)/100).toLocaleString("ko-KR"), f1 = v => k(v*1000), one = v => (Math.round(v)/10).toLocaleString("ko-KR"); // 원, 천원, 천원(소수 1자리) → 만원
+const km = v => mkt ? one(v/1000) : k(v); // 주변 중앙값. 인상 가정 중에는 소수 1자리
+const man = v => (Math.round(v/1000)/10).toLocaleString("ko-KR",{maximumFractionDigits:Math.abs(v)>=1e6?0:1})+"만";
+const sgn = v => (v>0?"+":v<0?"−":"")+man(Math.abs(v)), p1 = v => (Math.round(v*1000)/10).toFixed(1)+"%";
+const med = a => { const s=[...a].sort((x,y)=>x-y), m=s.length>>1; return s.length%2? s[m] : (s[m-1]+s[m])/2; };
+const IDX = {list:0,n:1,r:2};
+const vals = (mk,tier,w="r") => D.stores.filter(s=>(!tier||s.t===tier)&&s.m[mk]).map(s=>({v:s.m[mk][IDX[w]]*(1+mkt),s}));
+const stats = (mk,w="r") => Object.fromEntries(TIERS.map(t=>[t,med(vals(mk,t,w).map(x=>x.v))]));
+const partner = mk => META[mk]&&META[mk].fix ? PLAN[mk].rep : Math.round(PLAN[mk].reg*.7);
+const ours = mk => { const p=PLAN[mk]; return {now:p.now*1000, nw:p.rep*1000, list:p.reg*1000}; };
+const upTxt = (a,b) => a===b ? "그대로" : (b>a?"+":"−")+Math.abs(Math.round((b/a-1)*100))+"%";
+function pos(mk,v,w="r"){ const s=stats(mk,w), lo=s["중저가"], mid=s["중가"], hi=s["프리미엄"];
+  if(META[mk].bait) return v<=mid ? ["미끼 가격대","bait"] : ["중가 중간 가격 넘음","warn"];
+  if(v<lo) return ["중저가 중간보다 저렴","out"]; if(v<mid-.5) return ["목표 가격대보다 "+km(mid-v)+"만 저렴","out"]; if(v<=hi) return ["목표 가격대 안","in"]; return ["프리미엄 중간 가격 넘음","warn"]; }
+
+/* 매출·이윤: 12개월 실제 결제를 메뉴별 새 가격 비율로 다시 계산. 표에 없는 메뉴는 같은 분류의 비율을 따른다 */
+function sim(P){
+  const cat={}; let mo=0;
+  BASE.menus.forEach(m=>{ const p=P[m.key||m.name], c=cat[m.cat]=cat[m.cat]||{o:0,n:0,l:0,gr:0,gn:0,pt:0,dn:0,dr:0}, all=m.payN+m.payR;
+    c.o+=all; c.n+=(m.payN*p.new+m.payR*p.rep)/p.now; c.l+=all*p.reg/p.now;
+    c.dn+=m.payN*(p.reg-p.new)/p.now; c.dr+=m.payR*(p.reg-p.rep)/p.now; c.gr+=all*(p.reg-p.rep)/p.now; c.gn+=m.payN*(p.rep-p.new)/p.now;
+    if(!(m.key&&META[m.key].fix)) c.pt+=m.payR*(p.rep-Math.round(p.reg*.7))/p.now; });
+  const r={rev:0,list:0,gr:0,gn:0,pt:0,dn:0,dr:0}; let tot=0;
+  for(const c in BASE.cats){ const b=BASE.cats[c]; tot+=b; const x=(c!=="기타"&&cat[c])||{o:1,n:1,l:1,gr:0,gn:0,pt:0,dn:0,dr:0}, f=b/x.o/12; r.rev+=x.n*f; r.list+=x.l*f; r.gr+=x.gr*f; r.gn+=x.gn*f; r.pt+=x.pt*f; r.dn+=x.dn*f; r.dr+=x.dr*f; }
+  mo=tot/12; const cut=BASE.cats["컷"]/12;
+  r.now=mo; r.mat=cut*C.MATCUT+(mo-cut)*C.MAT; r.g=r.rev/mo-1;
+  r.accr=BASE.new_pay/12*r.rev/mo*C.ACCR*C.CONV + C.REF*2*r.rev/(BASE.nsvc/12)*C.ACCR;
+  const left=r.rev*(1-C.FEE)-r.mat-r.accr; r.pNow=mo*(1-C.FEE)-r.mat-C.FIXED; r.at=q=>{ const rev=r.rev*(1-q), p=left*(1-q)-C.FIXED; return {rev,p,d:p-r.pNow,m:p/rev}; };
+  r.q=C.LOSS; r.be=1-(r.pNow+C.FIXED)/left; return r;
+}
+
+const tip=document.getElementById("tip");
+function showTip(x,y,L){ tip.replaceChildren(...L.map((t,i)=>{const e=document.createElement(i?"div":"b"); e.textContent=t; return e;})); const r=tip.getBoundingClientRect();
+  tip.style.left=Math.max(8,Math.min(x+14,innerWidth-r.width-8))+"px"; tip.style.top=(y+14+r.height>innerHeight?y-r.height-10:y+14)+"px"; tip.style.opacity=1; }
+const hideTip=()=>{tip.style.opacity=0};
+addEventListener("keydown",e=>{if(e.key==="Escape")hideTip()}); addEventListener("scroll",hideTip,{passive:true});
+function tipOn(e,L){ e.setAttribute("tabindex","0"); e.setAttribute("role","img"); e.setAttribute("aria-label",L.join(". ")); e.style.cursor="help";
+  e.addEventListener("pointermove",v=>showTip(v.clientX,v.clientY,L)); e.addEventListener("pointerleave",hideTip);
+  e.addEventListener("focus",()=>{const r=e.getBoundingClientRect(); showTip(r.x+r.width/2,r.y+r.height/2,L)}); e.addEventListener("blur",hideTip); return e; }
+const NS="http://www.w3.org/2000/svg";
+function el(n,a,p){const e=document.createElementNS(NS,n);for(const x in a)e.setAttribute(x,a[x]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,a={}){const t=el("text",Object.assign({x,y,"text-anchor":"middle","font-size":10.5,fill:"var(--sub)"},a),p);t.textContent=s;return t}
+const F1 = Object.fromEntries(BASE.menus.filter(m=>m.key).map(m=>[m.key,m.f1]));
+const $=id=>document.getElementById(id), mktTxt=()=>`+${Math.round(mkt*100)}%`;
+const txtHalo={stroke:"#fff","stroke-width":3,"paint-order":"stroke"}, narrow=()=>matchMedia("(max-width:760px)").matches;
+// 카드 안쪽 폭. 숨은 탭에서도 같은 값이 나오도록 main 폭에서 계산한다
+const cardW=()=>{ const c=getComputedStyle(document.querySelector("main")); return document.querySelector("main").clientWidth-parseFloat(c.paddingLeft)*2-(narrow()?30:46); };
+function listTip(mk){ const p=PLAN[mk], s=stats(mk,"list"), off=v=>v===p.reg?"할인 없음":"정가 −"+Math.round((1-v/p.reg)*100)+"%";
+  return [`${META[mk].lab} 2월 정가 ${f1(p.reg)}만원`, `재방 할인가 ${f1(p.rep)} (${off(p.rep)}) · 지금 ${f1(p.now)}에서 ${upTxt(p.now,p.rep)}`, `신규 할인가 ${f1(p.new)} (${off(p.new)})`, META[mk].fix?"제휴 할인 없음":`제휴 할인가 ${f1(partner(mk))} (${off(partner(mk))})`, `주변 정가의 중간 가격${mkt?` (${mktTxt()} 가정)`:""}: 중저가 ${km(s["중저가"])} · 중가 ${km(s["중가"])} · 프리미엄 ${km(s["프리미엄"])}`, `1층 정가 ${f1(F1[mk])}`]; }
+// 우리보다 가격이 높은 매장 수. 같은 가격(0.05만 이내)은 따로 센다
+const higher=(mk,v)=>vals(mk).filter(x=>x.v>v+.5).length, same=(mk,v)=>vals(mk).filter(x=>Math.abs(x.v-v)<=.5).length;
+const rankTip=(mk,v)=>`주변 ${vals(mk).length}곳 중 ${higher(mk,v)}곳보다 저렴${same(mk,v)?`, ${same(mk,v)}곳과 같은 가격`:""}`;
+
+function legends(){
+  const it=(s,t)=>`<span><svg width="16" height="14" aria-hidden="true">${s}</svg>${t}</span>`, dot=(f,s,w=1)=>`<circle cx="8" cy="7" r="5" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+  const now=it(dot("#fff","#1356f0",2),"2층 지금 가격"), nw=it(`<circle cx="8" cy="7" r="6" fill="#1356f0"/>`,"2층 인상안 가격"), band=it(`<rect x="1" y="2" width="14" height="10" fill="#e8effe" stroke="#b9cdfb"/>`,"목표 가격대 (중가~프리미엄의 중간 가격)"), bt=it(`<rect x="1" y="2" width="14" height="10" fill="#eceff3" stroke="#d3d9e0"/>`,"미끼 가격대 (중저가~중가의 중간 가격)");
+  $("lg1").innerHTML=now+nw+band+bt;
+  $("lg2").innerHTML=now+nw+it(`<line x1="8" y1="1" x2="8" y2="13" stroke="#1356f0" stroke-width="2"/>`,"정가")+it(dot("#d3d9e0","#8f9aa8"),"중저가")+it(dot("#8f9aa8","#8f9aa8"),"중가")+it(dot("#3d4754","#3d4754"),"프리미엄")+band+bt;
+}
+function strip(mk,W){
+  const H=112,pad=22,y0=62, all=vals(mk), p=ours(mk), P=PLAN[mk], st=stats(mk), b=META[mk].bait;
+  const xs=all.map(x=>x.v).concat([p.now,p.nw,p.list]); let lo=Math.min(...xs),hi=Math.max(...xs); const sp=hi-lo||1; lo-=sp*.04; hi+=sp*.04;
+  const X=v=>pad+(v-lo)/(hi-lo)*(W-2*pad), svg=el("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%",role:"group","aria-label":`${META[mk].lab} 가격 분포`});
+  const m=el("marker",{id:"ah-"+mk,viewBox:"0 0 10 10",refX:8,refY:5,markerWidth:6,markerHeight:6,orient:"auto-start-reverse"},el("defs",{},svg)); el("path",{d:"M0,0 L10,5 L0,10 z",fill:"var(--accent)"},m);
+  const [a,z]=b?["중저가","중가"]:["중가","프리미엄"];
+  el("rect",{x:X(st[a]),y:28,width:Math.max(2,X(st[z])-X(st[a])),height:62,fill:b?"var(--bait)":"var(--band)",rx:4},svg);
+  el("line",{x1:pad,x2:W-pad,y1:y0,y2:y0,stroke:"var(--line)"},svg);
+  TIERS.forEach((t,i)=>{ const x=X(st[t]); el("line",{x1:x,x2:x,y1:14,y2:94,stroke:TC[t],"stroke-dasharray":"3 3"},svg); txt(svg,Math.max(36,Math.min(W-38,x)),i%2?107:10,`${t} ${km(st[t])}`,{"font-size":11}); });
+  const off={"중저가":-13,"중가":0,"프리미엄":13}, seen={};
+  all.forEach(({v,s})=>{ const key=s.t+v; seen[key]=(seen[key]||0)+1; const c=el("circle",{cx:X(v),cy:y0+off[s.t]+(seen[key]-1)*3,r:5,fill:TC[s.t],stroke:s.t==="중저가"?"var(--mid)":"#fff"},svg);
+    tipOn(c,[`${s.n} (${s.t})`,`정가 ${k(s.m[mk][0])} · 신규 ${k(s.m[mk][1])} · 재방 ${k(s.m[mk][2])}만원`,...(mkt?[`${mktTxt()} 가정하면 재방 ${k(v)}만원`]:[]),`2층에서 ${s.d}m`]); });
+  if(p.nw!==p.now) el("line",{x1:X(p.now),x2:X(p.nw)+(p.nw>p.now?-8:8),y1:y0,y2:y0,stroke:"var(--accent)","stroke-width":2,"marker-end":`url(#ah-${mk})`},svg);
+  tipOn(el("circle",{cx:X(p.now),cy:y0,r:6,fill:"#fff",stroke:"var(--accent)","stroke-width":2},svg),[`2층 지금 ${f1(P.now)}만원`,rankTip(mk,p.now)]);
+  const d=st["중가"]-p.nw;
+  tipOn(el("circle",{cx:X(p.nw),cy:y0,r:7,fill:"var(--accent)",stroke:"#fff","stroke-width":1.5},svg),[`2층 인상안 재방 할인가 ${k(p.nw)}만원`,`지금 ${f1(P.now)}에서 ${upTxt(p.now,p.nw)} · 정가 ${f1(P.reg)}`,d?`중가 매장의 중간 가격 ${km(st["중가"])}보다 ${km(Math.abs(d))}만원 ${d>0?"낮음":"높음"}`:`중가 매장의 중간 가격 ${km(st["중가"])}과 같음`,rankTip(mk,p.nw)]);
+  if(p.list!==p.nw){ const g=el("g",{},svg), x=X(p.list); el("line",{x1:x,x2:x,y1:y0-26,y2:y0+22,stroke:"var(--accent)","stroke-width":2.5},g); el("rect",{x:x-11,y:22,width:22,height:66,fill:"transparent"},g);
+    txt(g,Math.max(34,Math.min(W-34,x)),28,`정가 ${f1(P.reg)}`,{"font-size":11,"font-weight":600,fill:"var(--ink)",...txtHalo}); tipOn(g,listTip(mk)); }
+  return svg;
+}
+const cnt=mk=>{const m=BASE.menus.find(x=>x.key===mk); return (m.nN+m.nR)/12;};
+function rows(){
+  const R=$("rows"), W=narrow()?cardW():cardW()-140-170-28; R.replaceChildren();
+  [["올리는 시술","목표 가격대: 중가~프리미엄의 중간 가격",UP],["미끼 시술",`자주 찾는 시술은 낮게 유지. 커트+다운펌(월 ${Math.round(cnt("down_cut"))}건)을 미끼로 볼지는 미정`,BAIT]].forEach(([t,s,ks])=>{
+    const g=document.createElement("div"); g.className="grp"; g.innerHTML=`${t}<span>${s}</span>`; R.appendChild(g);
+    ks.forEach(mk=>{ const M=META[mk], P=PLAN[mk], p=ours(mk), [pl,cl]=pos(mk,p.nw), warn=M.bait&&P.rep>P.now;
+      const d=document.createElement("div"); d.className="row";
+      d.innerHTML=`<div class="mname">${M.lab}<small>${M.note?M.note+" · ":""}월 ${Math.round(cnt(mk))}건</small></div><div class="chart"></div>
+      <div class="side"><div><span class="big">${p.now===p.nw?f1(P.now):f1(P.now)+" → "+f1(P.rep)}만</span> <span class="up">${upTxt(p.now,p.nw)}</span></div>
+      <div>${warn?'<span class="pill warn">미끼 시술인데 오름</span>':`<span class="pill ${cl}">${pl}</span>`}</div>
+      ${P.reg===P.rep?"":`<div>${editing?"":`정가 ${f1(P.reg)} · `}신규 ${f1(P.new)}</div>`}
+      ${editing&&M.fr?`<label>정가 <input type="number" step="0.5" min="0.5" value="${P.reg/10}" aria-label="${M.lab} 2월 정가(만원)"> 만원</label>`:""}</div>`;
+      d.querySelector(".chart").appendChild(strip(mk,W)); const inp=d.querySelector("input"); if(inp){
+      inp.addEventListener("pointerenter",e=>showTip(e.clientX,e.clientY,listTip(mk))); inp.addEventListener("pointerleave",hideTip);
+      inp.addEventListener("change",()=>{ const v=Math.round(inp.value*10); if(!(v>0)) return; P.reg=v; P.rep=Math.round(v*M.fr); P.new=Math.round(v*M.fn); edited=true; render(); }); }
+      R.appendChild(d); }); });
+}
+function overview(){
+  const W=cardW(), n=W<560, rh=28,top=26,left=n?88:110,right=n?74:136,H=top+ORDER.length*rh+18, svg=el("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%",role:"img","aria-label":"시술별로 우리가 더 저렴한 매장 수"}), X=v=>left+v/100*(W-left-right), at=(mk,v)=>100*(1-higher(mk,v)/vals(mk).length);
+  [0,25,50,75,100].forEach(v=>{ el("line",{x1:X(v),x2:X(v),y1:top-6,y2:H-6,stroke:"var(--line)"},svg); const t={0:n?"모든 곳":"모든 곳보다 저렴",50:n?"절반":"절반보다 저렴",100:"0곳"}[v]; if(t) txt(svg,X(v),14,t,{"font-size":11,"text-anchor":v?"middle":"start"}); });
+  ORDER.forEach((mk,i)=>{ const b=META[mk].bait, y=top+i*rh+rh/2+(b?8:0), st=stats(mk), p=ours(mk), [q,z]=(b?["중저가","중가"]:["중가","프리미엄"]).map(t=>X(at(mk,st[t])));
+    el("rect",{x:q,y:y-9,width:Math.max(2,z-q),height:18,fill:b?"var(--bait)":"var(--band)",rx:3},svg); txt(svg,left-10,y+4,META[mk].lab,{"text-anchor":"end","font-size":n?12:13,fill:"var(--ink)"});
+    const a=at(mk,p.now), c=at(mk,p.nw), ha=higher(mk,p.now), hc=higher(mk,p.nw), N=n?"":`${vals(mk).length}곳 중 `; el("line",{x1:X(a),x2:X(c),y1:y,y2:y,stroke:"var(--accent)","stroke-width":2},svg);
+    el("circle",{cx:X(a),cy:y,r:5,fill:"#fff",stroke:"var(--accent)","stroke-width":2},svg); if(a!==c||p.now!==p.nw) el("circle",{cx:X(c),cy:y,r:6,fill:"var(--accent)"},svg);
+    txt(svg,W-2,y+4,p.now===p.nw?`${N}${hc}곳`:`${N}${ha} → ${hc}곳`,{"text-anchor":"end","font-size":12,fill:"var(--ink)"}); });
+  $("overview").replaceChildren(svg);
+}
+/* 시술별 인상률: 재방 할인가 기준. 막대 길이는 세 가격안이 같은 자를 쓴다 */
+const incOf=(m,pl)=>{ const P=pl[m.key||m.name]; return P.rep/P.now-1; };
+function increase(){
+  const R=BASE.menus.map(m=>({m,P:PLAN[m.key||m.name],g:incOf(m,PLAN),L:m.key?META[m.key].lab:m.name})).sort((a,b)=>b.g-a.g||b.P.now-a.P.now), up1=R.filter(r=>r.g>0), pct=v=>upTxt(1,1+v);
+  const max=Math.max(...R.map(r=>Math.abs(r.g)),...Object.keys(SCEN).flatMap(s=>{ const pl=planOf(s); return BASE.menus.map(m=>incOf(m,pl)); }));
+  const [t,...o]=up1, lo=o.length?pct(o[o.length-1].g):"", hi=o.length?pct(o[0].g):"";
+  $("inch").textContent=!t?"지금 가격보다 오르는 시술이 없어요":`${o.length?"가장 많이 오르는":"오르는"} 시술은 ${t.L}, ${pct(t.g)}예요${o.length?`. 나머지 인상 시술은 ${lo===hi?lo:lo+"~"+hi.slice(1)}예요`:""}`;
+  $("inc").replaceChildren(...R.map(r=>{ const e=document.createElement("div"), same=r.P.now===r.P.rep; e.className=same?"same":r===t?"top":"";
+    e.innerHTML=`<span class="nm">${r.L}</span><span class="bw">${same?"":`<span class="bar1" style="width:calc((100% - 56px)*${(Math.abs(r.g)/max).toFixed(4)})"></span>`}<b>${pct(r.g)}</b></span><span class="pr">${same?f1(r.P.now):f1(r.P.now)+" → "+f1(r.P.rep)}만</span>`;
+    return tipOn(e,[`${r.L} ${pct(r.g)}`,`재방 할인가 ${f1(r.P.now)} → ${f1(r.P.rep)}만원`,`신규 할인가 ${f1(r.P.now)} → ${f1(r.P.new)}만원 (${upTxt(r.P.now,r.P.new)})`,`정가 ${f1(r.P.reg)}만원 · 월 ${Math.round((r.m.nN+r.m.nR)/12)}건`]); }));
+  const n=R.map(r=>r.P.new/r.P.now-1), a=Math.min(...n), z=Math.max(...n);
+  $("incn").textContent=`첫 방문 손님이 내는 신규 할인가는 지금과 비교해 ${pct(a)}~${pct(z)}예요. 시술에 마우스를 올리면 신규 할인가와 정가도 나와요.`;
+}
+function bait(){
+  let h=`<table><thead><tr><th>시술</th><th>월 건수</th><th>역할</th><th>지금</th><th>2월 재방 할인가</th><th>변화</th><th>중가 중간 가격</th><th>판정</th></tr></thead><tbody>`;
+  [...ORDER].sort((a,b)=>cnt(b)-cnt(a)).forEach(mk=>{ const P=PLAN[mk], M=META[mk], mid=stats(mk)["중가"]; let v,c;
+    if(M.bait) [v,c]=P.rep===P.now?["낮게 유지","bait"]:["미끼 시술인데 오름","warn"]; else if(mk==="down_cut") [v,c]=P.rep>P.now?["올림 · 미끼 여부 미정","out"]:["낮게 유지","bait"]; else [v,c]=[P.rep>P.now?"올림":"그대로","in"];
+    h+=`<tr><td>${M.lab}</td><td>${cnt(mk).toFixed(1)}</td><td>${M.bait?"미끼":"올리는 시술"}</td><td>${f1(P.now)}</td><td>${f1(P.rep)}</td><td>${upTxt(P.now,P.rep)}</td><td>${km(mid)}</td><td><span class="pill ${c}">${v}</span></td></tr>`; });
+  $("bait").innerHTML=h+"</tbody></table>";
+}
+/* 할인 구조: 막대 전체가 정가. 손님별로 내는 돈과 할인을 나눈다 */
+function gaps(S){
+  const box=$("pbars"), none=[], all=BASE.menus, lab=m=>m.key?META[m.key].lab:m.name; box.replaceChildren();
+  [["다운펌",["다운펌·컷세트"]],["일반펌",["일반펌"]],["열펌",["열펌"]],["염색·클리닉",["염색","클리닉"]],["",["컷"]]].forEach(([title,cats])=>{ let first=true;
+   all.filter(m=>cats.includes(m.cat)).forEach(m=>{ const P=PLAN[m.key||m.name], L=lab(m), pt=m.key?partner(m.key):Math.round(P.reg*.7), avg=(m.nN*P.new+m.nR*P.rep)/(m.nN+m.nR), off=v=>Math.round((1-v/P.reg)*100);
+    if(P.reg===P.new&&P.reg===P.rep){ none.push(`${L} ${f1(P.reg)}만`); return; }
+    if(first&&title){ const h=document.createElement("div"); h.className="dgrp"; h.textContent=title; box.appendChild(h); first=false; }
+    const d=document.createElement("div"); d.className="dcard"; d.innerHTML=`<div class="dh"><b>${L}</b><span>정가 ${f1(P.reg)}만 · 평균 ${one(avg)}만 받음</span></div>`;
+    const line=(n,v,segs,T)=>{ const e=document.createElement("div"); e.className="dline"; e.innerHTML=`<span>${n}</span>`; const b=document.createElement("div"); b.className="dbar";
+      segs.forEach(([c,w,t])=>{ if(w<=0) return; const x=document.createElement("div"); x.className=c; x.style.flex=`${w/P.reg} 1 0`; x.textContent=t; b.appendChild(x); }); e.appendChild(tipOn(b,T));
+      const o=document.createElement("span"); o.className="off"; o.innerHTML=`<i>${f1(P.reg-v)}만 </i><b>${off(v)}% 할인</b>`; e.appendChild(o); d.appendChild(e); };
+    line("신규",P.new,[["s1",P.new,f1(P.new)+"만"],["s3",P.reg-P.new,"−"+f1(P.reg-P.new)]],[`${L} 신규 손님 ${f1(P.new)}만원`,`정가 ${f1(P.reg)}에서 신규 할인 ${f1(P.reg-P.new)} (${off(P.new)}%)`]);
+    line("재방",P.rep,[["s1",P.rep,f1(P.rep)+"만"],["s3",P.reg-P.rep,"−"+f1(P.reg-P.rep)]],[`${L} 재방 손님 ${f1(P.rep)}만원`,`정가 ${f1(P.reg)}에서 재방 할인 ${f1(P.reg-P.rep)} (${off(P.rep)}%)`]);
+    if(pt<P.rep) line("제휴",pt,[["s1",pt,f1(pt)+"만"],["s2",P.rep-pt,"−"+f1(P.rep-pt)],["s3",P.reg-P.rep,"−"+f1(P.reg-P.rep)]],[`${L} 제휴 손님 ${f1(pt)}만원`,`재방 할인 ${f1(P.reg-P.rep)} (${off(P.rep)}%)`,`제휴 추가 할인 ${f1(P.rep-pt)} (${off(pt)-off(P.rep)}%p)`]);
+    else { const e=document.createElement("div"); e.className="dline"; e.innerHTML='<span>제휴</span><span class="none">추가 할인 없음</span>'; d.appendChild(e); }
+    box.appendChild(d); }); });
+  const tot=Object.values(BASE.cats).reduce((x,y)=>x+y,0), cov=all.reduce((x,m)=>x+m.payN+m.payR,0)/tot;
+  $("nodisc").textContent=(none.length?`${none.join(", ")}은 할인 없이 정가 그대로 받아요. `:"")+`가격안에 있는 시술 ${all.length}개이고, 매출의 ${Math.round(cov*100)}%예요. 탈색, 두피, 패키지처럼 아직 새 가격을 정하지 않은 시술(${Math.round((1-cov)*100)}%)은 빠져 있어요.`;
+  $("h3").textContent=`정가가 10만원이면 실제로 받는 돈은 평균 ${one(S.rev/S.list*100)}만원이에요.`;
+  $("gaph").textContent=`한 달에 할인으로 빠지는 돈: ${man(S.gr+S.gn)} (정가 매출의 ${p1((S.gr+S.gn)/S.list)})`;
+  $("gapmeta").textContent=`손님이 지금 그대로일 때 정가로 다 받으면 월 ${man(S.list)}, 할인하고 받으면 ${man(S.rev)}이에요.`;
+  const st=(t,g,b)=>`<div class="step"><b>${t}</b><em>${g}</em>${b}</div>`, R=PLAN.root, ro=R.reg>R.rep;
+  $("gaps").innerHTML=[
+    st("신규 할인",`−30% · 월 ${man(S.dn)}`,`첫 예약을 부담 없이 하도록 깎아 주는 돈이에요. 주변 신규 할인은 10~25%예요. 다운펌${ro?"과 뿌리염색":""}은 −20%예요.`),
+    st("재방 할인",`−20% · 월 ${man(S.dr)}`,`단골 대부분이 받아서 사실상 우리 판매가예요.${ro?" 뿌리염색은 −10%예요.":""}`),
+    st("제휴 추가 할인","재방 할인에 10%p 더 · 지금 0원",`제휴처 손님은 올 때마다 받아요. 재방 결제의 10%가 제휴로 바뀌면 월 ${man(S.pt*.1)}이 더 빠져요.`),
+    st("적립",`결제의 5% · 월 ${man(S.accr)}`,"첫 방문 손님의 다음 방문과 친구 추천에 써요 [가설].")].join("");
+}
+/* 월 이윤: 지금과 올린 뒤를 같은 자로 비교. 이윤을 왼쪽에 맞춰 길이가 바로 비교되게 한다 */
+const f1d=v=>(Math.round(v*10)/10).toLocaleString("ko-KR"), W={n:q=>Math.round(q*BASE.work.guests), d:q=>f1d(q*BASE.work.days), t:q=>`${f1d(q*100)}%(약 ${Math.round(q*BASE.work.guests)}명)`}, up=v=>`${v<0?"−":"+"}${f1d(Math.abs(v)*100)}%`;
+const m1=v=>(Math.round(v/1000)/10).toLocaleString("ko-KR",{minimumFractionDigits:1})+"만";
+function money(S){
+  const e=S.at(S.q), z=S.at(0), cost=(rev,q)=>S.mat*(1-q)+rev*C.FEE, now={rev:S.now,p:S.pNow,mat:cost(S.now,0),ac:0}, aft={rev:e.rev,p:e.p,mat:cost(e.rev,S.q),ac:S.accr*(1-S.q)}, keep={rev:z.rev,p:z.p,mat:cost(z.rev,0),ac:S.accr}, max=Math.max(now.rev,aft.rev,keep.rev), box=$("mbars"); box.replaceChildren();
+  [["지금","",now],["올린 뒤",`방문 ${W.t(S.q)} 감소`,aft],["올린 뒤","방문 유지",keep]].forEach(([n,sub,o])=>{
+    const d=document.createElement("div"); d.className="mrow"; d.innerHTML=`<div class="ml">${n}<small>${sub}</small></div><div class="mbar" style="width:${o.rev/max*100}%"></div><div class="mt">${man(o.rev)}${o===now?"":`<small>매출 ${up(o.rev/S.now-1)}</small>`}</div>`; const b=d.querySelector(".mbar");
+    [["c1","이윤",o.p],["c2","고정비",C.FIXED],["c3","재료·수수료",o.mat],["c4","적립",o.ac]].forEach(([c,t,v])=>{ if(v<=0) return; const x=document.createElement("div"); x.className=c; x.style.flex=`${v/o.rev} 1 0`; if(v/o.rev*cardW()>50) x.innerHTML=`<b>${man(v)}</b><span>${p1(v/o.rev)}</span>`; b.appendChild(tipOn(x,[`${t} ${m1(v)}원`,`매출의 ${p1(v/o.rev)}`])); });
+    box.appendChild(d); });
+  const row=(t,f,s,cls="")=>{ const a=f(now), b=f(aft), c=b-a, cell=(v,o)=>!v?"없음":`${s<0&&v?"−":""}${m1(v)}${f===rv?"":` <small>(${p1(v/o.rev)})</small>`}`; return `<tr class="${cls}"><td>${t}</td><td>${cell(a,now)}</td><td>${cell(b,aft)}</td><td>${Math.round(c/1000)?(c*s>0?"+":"−")+m1(Math.abs(c))+(s<0?(c>0?" <small>더 나감</small>":" <small>덜 나감</small>"):f===rv?` <small>(${up(c/a)})</small>`:""):"그대로"}</td></tr>`; }, rv=o=>o.rev;
+  $("mtab").innerHTML=`<table><thead><tr><th>한 달 평균</th><th>지금</th><th>올린 뒤 (예상)</th><th>변화</th></tr></thead><tbody>${row("매출",rv,1)}${row("재료·수수료",o=>o.mat,-1)}${row("적립",o=>o.ac,-1)}${row("고정비",()=>C.FIXED,-1)}${row("지출 합계",o=>o.rev-o.p,-1,"tot")}${row("이윤",o=>o.p,1,"big")}</tbody></table>`;
+  $("mh").textContent=`지금과 비교: ${label()}`;
+  const gr=v=>`${v>=now.p?"+":"−"}${Math.round(Math.abs(v/now.p-1)*100)}%`, ex=1-S.q;
+  $("h4").textContent=`지금은 월 ${man(now.p)}이 남고, 올리면 ${man(aft.p)}~${man(keep.p)}이 남아요.`;
+  $("d4").innerHTML=`방문이 ${W.t(S.q)} 줄면 ${man(aft.p)}, 그대로 유지되면 ${man(keep.p)}이에요. 별 원장님 매출에서 재료·수수료, 적립, 고정비를 뺀 돈이고, <b>원장님 급여는 아직 빼지 않았어요</b> [추정].`;
+  $("costsum").innerHTML=`재료비는 매출의 <b>${p1(S.mat/S.now)}</b>, 월 <b>${man(S.mat)}</b>이에요. 재료비, 수수료, 고정비를 모두 더한 지출 비율은 <b>${p1(1-S.pNow/S.now)}</b>예요.`;
+  // 왜 이만큼인가: 평균 인상률을 셋으로 나누고, 더 받는 돈이 이윤이 되기까지
+  const g3=[["컷을 뺀 재방 손님","payR","rep",m=>m.cat!=="컷"],["컷을 뺀 신규 손님","payN","new",m=>m.cat!=="컷"],["컷 (신규·재방)",null,null,m=>m.cat==="컷"]].map(([t,pay,key,f])=>{ let o=0,n=0; BASE.menus.filter(f).forEach(m=>{ const P=PLAN[m.key||m.name]; (pay?[[pay,key]]:[["payR","rep"],["payN","new"]]).forEach(([y,x])=>{ o+=m[y]; n+=m[y]*P[x]/P.now; }); }); return [t,o,n/o-1]; }), gt=g3.reduce((x,y)=>x+y[1],0), pc=v=>Math.abs(v)<.0005?"그대로":(v>0?"+":"−")+p1(Math.abs(v));
+  $("wh").textContent=`실제로 받는 돈은 평균 ${p1(S.g)} 올라요`;
+  $("why").innerHTML=g3.map(([t,o,g])=>`<div>${t}<b>${pc(g)}</b>매출의 ${Math.round(o/gt*100)}%</div>`).join("");
+  waterfall([["더 받는 돈",z.rev-S.now,"t"],[`방문 ${f1d(S.q*100)}% 감소`,e.rev-z.rev],["적립·수수료",-(aft.ac+(e.rev-S.now)*C.FEE)],["재료비 절약",S.mat*S.q],["이윤 변화",e.d,"p"]]);
+  // 새 가격을 정한 시술만 올릴 때: 가격 미정 시술(같은 분류 평균만큼 오른다고 본 몫)을 뺀다
+  const g1=BASE.menus.reduce((x,m)=>{ const P=PLAN[m.key||m.name]; return x+m.payN*(P.new/P.now-1)+m.payR*(P.rep/P.now-1); },0)/12, un=S.rev-S.now-g1, only=q=>((S.now+g1)*(1-C.FEE)-S.mat-S.accr)*(1-q)-C.FIXED-S.pNow, o1=only(S.q), o0=only(0);
+  $("wnote").innerHTML=`가장 크게 깎이는 부분은 <b>방문 감소</b>예요. ${W.t(S.q)}은 실제 기록이 아니라 가정이에요 [추정].<br><b>옛 가격으로 받는 손님이 있으면 이윤은 이보다 덜 늘어요.</b> 2026년 2월 컷 정가를 약 10% 올렸을 때, 10건 중 4건은 옛 가격 이하로 받아서 실제 평균은 4.4%만 올랐어요 [확인].<br>더 받는 돈 ${man(S.rev-S.now)} 중 ${man(un)}은 탈색, 두피처럼 <b>올릴 예정이지만 새 가격을 아직 정하지 않은 시술</b>도 비슷한 시술만큼 올린다고 본 금액이에요. 가격을 정한 시술만 올리면 이윤은 월 ${man(o1)}~${man(o0)} 늘어요 [추정].`;
+  $("benote").innerHTML=`괄호 안 %는 매출에서 차지하는 비율이에요. 새 가격은 별 원장님 시술에만 적용돼서 별 원장님 매출만 담았어요. 다른 디자이너 매출, 제품 판매, 1층 매출은 빠져 있어요.<br>정액권으로 받은 시술은 시술 금액 그대로 넣었어요. 더 넣어 준 금액만큼 실제로 받은 돈은 월 35만~40만 정도 적어요 [추정]. 지금과 올린 뒤에 모두 들어가는 금액이라 늘어나는 이윤에는 영향이 작아요(월 1만~5만).`;
+  // 줄어든 손님을 날수로: 별 원장님이 일한 날과 받은 손님 수(HandSOS)로 환산
+  $("rh").textContent=`한 달에 ${W.d(S.be)}일치 손님이 줄어도 지금만큼 벌어요`;
+  $("rest").innerHTML=tile("방문이 그대로면",`이윤 ${sgn(z.d)}`,`매출은 ${sgn(z.rev-S.now)}. 일하는 시간은 지금과 같아요`)
+   +tile(`방문이 ${W.t(S.q)} 줄면`,`이윤 ${sgn(e.d)}`,`매출은 ${sgn(e.rev-S.now)}. <b>쉬는 시간 ${W.d(S.q)}일치</b>가 생겨요`)
+   +tile(`방문이 ${W.t(S.be)} 줄면`,"지금과 같아요",`<b>쉬는 시간 ${W.d(S.be)}일치</b>가 생겨요. 이보다 더 줄면 지금보다 적게 벌어요`);
+  $("restn").innerHTML=`지금은 한 달에 ${f1d(BASE.work.days)}일 일하고 손님 ${Math.round(BASE.work.guests)}명을 받아요 [확인 HandSOS, 방문 횟수 기준]. 줄어든 방문을 하루 평균 ${f1d(BASE.work.guests/BASE.work.days)}명으로 나눠 날수로 바꿨어요. 빈 시간은 여러 날에 흩어질 수 있어요. 하루를 통째로 쉬려면 예약을 모아 받아야 해요.`;
+}
+function waterfall(T){
+  const W=cardW(), n=W<560, rh=30,left=n?118:140,right=70,H=T.length*rh+4,mx=Math.max(...T.map(t=>Math.abs(t[1]))),X=v=>left+Math.max(0,v)/mx*(W-left-right), svg=el("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%",role:"group","aria-label":"더 받는 돈이 이윤이 되기까지"}); let run=0;
+  T.forEach(([l,v,t],i)=>{ const y=i*rh+4, a=t?v:run, b=t?0:run+v; run=t?v:run+v; const x=X(Math.min(a,b)), w=Math.max(2,Math.abs(X(a)-X(b)));
+    txt(svg,0,y+16,l,{"text-anchor":"start","font-size":n?12:13,fill:"var(--ink)","font-weight":t?700:400});
+    tipOn(el("rect",{x,y:y+1,width:w,height:rh-10,rx:3,fill:t==="p"?"var(--accent)":t?"var(--prem)":"var(--neutral)"},svg),[`${l} ${sgn(v)}원`]);
+    txt(svg,W-2,y+16,sgn(v),{"text-anchor":"end","font-size":13,fill:t==="p"?"var(--accent)":"var(--ink)","font-weight":t?700:400}); });
+  $("wf").replaceChildren(svg);
+}
+const label=()=>edited?"직접 수정한 값":SCEN[scen].name;
+const tile=(a,v,d)=>`<div class="tile"><div class="k">${a}</div><div class="v">${v}</div><div class="d">${d}</div></div>`;
+function profit(S){
+  const list=Object.keys(SCEN).map(s=>[SCEN[s].name,sim(planOf(s)),s===scen&&!edited]); if(edited) list.push(["직접 수정한 값",S,true]);
+  const tb=(H,now,f)=>`<table><thead><tr>${H.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody><tr><td>지금</td>${now.map(x=>`<td>${x}</td>`).join("")}</tr>${list.map(([n,s,on])=>`<tr class="${on?"on":""}"><td>${n}</td>${f(s,s.at(0),s.at(s.q)).map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  $("ptbl").innerHTML=tb(["가격안","평균 인상",`이윤 (방문 ${f1d(S.q*100)}% 감소)`,"이윤율","이윤 (방문 유지)","본전이 되는 방문 감소"],["0%",man(S.pNow),p1(S.pNow/S.now),man(S.pNow),"해당 없음"],(s,a,x)=>["+"+p1(s.g),`<b>${man(x.p)} (${sgn(x.d)})</b>`,p1(x.m),`${man(a.p)} (${sgn(a.d)})`,`${W.t(s.be)}`]);
+  $("ptbl2").innerHTML=tb(["가격안","평균 인상률","할인 후 매출 (방문 유지)","이윤 (방문 유지)","방문 감소 가정","예상 이윤","예상 이윤율","본전이 되는 방문 감소"],["0%",man(S.now),man(S.pNow),"0%",man(S.pNow),p1(S.pNow/S.now),"해당 없음"],(s,a,x)=>["+"+p1(s.g),`${man(s.rev)} (${sgn(s.rev-s.now)})`,`${man(a.p)} (${sgn(a.d)})`,p1(s.q),`${man(x.p)} (${sgn(x.d)})`,p1(x.m),p1(s.be)]);
+}
+const withMkt=(g,f)=>{ const o=mkt; mkt=g; const x=f(); mkt=o; return x; };
+const bandOf=f=>UP.filter(m=>pos(m,f(m))[1]==="in"), avgHigher=f=>UP.reduce((a,m)=>a+higher(m,f(m)),0)/UP.length, cheapUp=f=>UP.filter(m=>f(m)<stats(m)["중가"]-.5), nowP=m=>ours(m).now, newP=m=>ours(m).nw;
+function mtable(){
+  const cur=mkt, was=withMkt(0,()=>[avgHigher(nowP),cheapUp(nowP).length]), c=MKT.map(([g])=>withMkt(g,()=>({g,t:g?`+${Math.round(g*100)}%`:"그대로",h:avgHigher(newP),k:cheapUp(newP).length}))), r=Math.round;
+  const tr=(t,d,w,f)=>`<tr><td>${t}<small>${d}</small></td><td>${w}</td>${c.map(x=>`<td class="${x.g===cur?"on":""}"><b>${f(x)}</b></td>`).join("")}</tr>`;
+  $("mtbl").innerHTML=`<table class="mk"><thead><tr><th rowspan="2"></th><th rowspan="2">올리기<br>전</th><th colspan="4" class="grp">우리가 올린 뒤, 주변 매장이</th></tr><tr>${c.map(x=>`<th class="${x.g===cur?"on":""}">${x.t}</th>`).join("")}</tr></thead><tbody>${tr("우리가 더 저렴한 매장","주변 약 26곳 중, 올리는 시술 7개 평균",r(was[0])+"곳",x=>r(x.h)+"곳")}${tr("중가 매장보다 저렴한 시술","올리는 시술 7개 중, 중가 매장의 중간 가격과 비교",was[1]+"개",x=>x.k+"개")}</tbody></table>`;
+  const [a,,b,d]=c, last=r(d.h)>r(was[0])?`20% 올리면 ${r(d.h)}곳으로, 올리기 전보다도 저렴한 쪽이 돼요`:`20% 올리면 ${r(d.h)}곳이 돼요`;
+  $("mnote").innerHTML=`<b>읽는 법</b>: 지금은 주변 약 26곳 중 ${r(was[0])}곳보다 저렴해요. 우리만 올리면 ${r(a.h)}곳으로 줄어요. 주변도 10% 올리면 ${r(b.h)}곳, ${last}.`;
+}
+function table(){
+  const part=(t,w)=>{ let h=`<h3>${t}</h3><table><thead><tr><th>시술</th><th>중저가 중간 가격</th><th>중가 중간 가격</th><th>프리미엄 중간 가격</th><th>2층 지금</th><th>인상안</th><th>인상안 정가</th><th>위치</th></tr></thead><tbody>`;
+    ORDER.forEach(mk=>{ const s=stats(mk,w), P=PLAN[mk], v=(w==="r"?P.rep:P.new); h+=`<tr><td>${META[mk].lab}</td>${TIERS.map(t=>`<td>${km(s[t])}</td>`).join("")}<td>${f1(P.now)}</td><td><b>${f1(v)}</b></td><td>${f1(P.reg)}</td><td>${pos(mk,v*1000,w)[0]}</td></tr>`; });
+    return h+"</tbody></table>"; };
+  $("tbl").innerHTML=part("재방 할인가 (단골)","r")+part("신규 할인가 (첫 방문)","n");
+}
+function summary(S){
+  const nm=a=>a.map(m=>META[m].lab).join(", "), a=withMkt(0,()=>bandOf(nowP)), b=bandOf(newP), b0=withMkt(0,()=>bandOf(newP)), rest=UP.filter(m=>!b.includes(m)), bad=BAIT.filter(m=>PLAN[m].rep>PLAN[m].now), e=S.at(S.q);
+  const z=S.at(0), grow=e.d>=0?`이윤은 월 ${man(e.d)}~${man(z.d)} 늘어요`:`이윤은 월 ${man(-e.d)} 줄 수 있어요`, cheap=cheapUp(newP), over=UP.filter(m=>newP(m)>stats(m)["프리미엄"]), pre=mkt?`주변도 ${Math.round(mkt*100)}% 올리면 `:"", yet=mkt?"":"올려도 ", all="올리는 시술 7개";
+  $("h1").textContent=`${pre}${cheap.length===7?yet+"시술 7개 모두 중가 매장의 중간 가격보다 저렴하고":cheap.length?`${yet}시술 7개 중 ${cheap.length}개는 중가 매장의 중간 가격보다 저렴하고`:b.length===7?"올리는 시술 7개가 모두 목표 가격대에 들어가고":`올리는 시술 7개 중 ${b.length}개가 목표 가격대에 들어가고`}, ${grow}.`;
+  $("h2").textContent=pre+(cheap.length===7?"올리는 시술 7개 모두 중가 매장의 중간 가격보다 저렴해요.":cheap.length>3?`${all} 중 ${cheap.length}개는 ${yet}중가 매장의 중간 가격보다 저렴해요.`:cheap.length?`${nm(cheap)}은 ${yet}중가 매장의 중간 가격보다 저렴해요.`:over.length?`${nm(over)}은 프리미엄 매장의 중간 가격을 넘어요.`:"올리는 시술 7개 모두 중가와 프리미엄 사이에 들어가요.");
+  $("sum").innerHTML=
+    tile("목표 가격대에 든 시술",`${a.length} → ${b.length}개`,`올리는 시술 7개 중.${mkt?` 주변이 그대로면 ${b0.length}개.`:""} ${!rest.length?"모두 들어감":`${cheap.length?"아직 더 저렴한 시술: "+nm(cheap):""}${over.length?`${cheap.length?". ":""}프리미엄 중간 가격을 넘은 시술: ${nm(over)}`:""}`}`)
+   +tile("미끼 시술",bad.length?`${nm(bad)} ${bad.map(m=>upTxt(PLAN[m].now,PLAN[m].rep)).join(", ")}`:"모두 그대로",bad.length?"컷은 그대로예요. 낮게 두기로 한 기준에서 벗어나요":"컷과 뿌리염색 모두 지금 가격 그대로예요")
+   +tile("월 이윤 (추정)",`${man(S.pNow)} → ${man(e.p)}~${man(z.p)}`,`방문이 ${W.t(S.q)} 줄면 ${man(e.p)}, 그대로면 ${man(z.p)}. 한 달에 ${W.d(S.be)}일치 손님이 줄어도 지금만큼 남아요`);
+}
+/* 할인율 표시: 전체염색 예시. 할인율은 실제보다 크게 적지 않도록 내림한다 */
+function phase(){
+  const P=PLAN.color_f, off=v=>Math.floor((1-v/P.reg)*100+1e-9), col=(t,a)=>`<div class="step"><b>${t}</b><dl>${a.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl></div>`;
+  $("phase").innerHTML=col("2월 1일부터: 금액만",[["첫 방문",f1(P.new)+"만"],["재방문",f1(P.rep)+"만"]])+col("4월 21일부터: 할인율도",[["첫 방문",`${off(P.new)}% 할인 ${f1(P.new)}만`],["재방문",`${off(P.rep)}% 할인 ${f1(P.rep)}만`]]);
+}
+function render(){ hideTip(); const S=sim(PLAN); phase(); summary(S); increase(); overview(); mtable(); rows(); bait(); gaps(S); money(S); profit(S); table();
+  document.querySelectorAll("#scen input").forEach(e=>e.checked=e.value===scen&&!edited);
+  $("ourst").textContent=edited?"직접 수정함":"가격안 선택";
+  const b=$("edit"); b.setAttribute("aria-pressed",editing); b.textContent=editing?"수정 칸 닫기":"정가 직접 수정"; }
+const radios=(id,items,on,fn)=>{ const e=$(id); e.innerHTML=items.map(([v,t])=>`<label><input type="radio" name="${id}" value="${v}"${v===on?" checked":""}><span>${t}</span></label>`).join(""); e.addEventListener("change",x=>{ fn(x.target.value); render(); }); };
+radios("scen",Object.entries(SCEN).map(([v,o])=>[v,o.btn]),"A",v=>{ scen=v; edited=false; PLAN=planOf(v); });
+radios("mkt",MKT,0,v=>{ mkt=+v; });
+// 재료비율 두 칸. 0~60 사이 숫자만 받고, 아니면 이전 값으로 되돌린다
+[["mcut","MATCUT"],["metc","MAT"]].forEach(([id,k])=>{ const e=$(id); e.value=C[k]*100; e.addEventListener("change",()=>{ const v=e.valueAsNumber; if(v>=0&&v<=60){ C[k]=v/100; render(); } e.value=Math.round(C[k]*1000)/10; }); });
+$("edit").addEventListener("click",()=>{ editing=!editing; render(); });
+
+/* 탭. 할인 구조·월 이윤은 주변 가격과 무관해 그 버튼을 잠근다 */
+const TABS=[...document.querySelectorAll("[role=tab]")], NOMKT=["t3","t4"];
+function openTab(t,focus){ hideTip();
+  TABS.forEach(x=>{ const on=x===t, p=$(x.getAttribute("aria-controls")); x.setAttribute("aria-selected",on); x.tabIndex=on?0:-1; if(on) p.removeAttribute("hidden"); else p.setAttribute("hidden","until-found"); });
+  const off=NOMKT.includes(t.id); $("mktset").disabled=off; $("mktst").textContent=off?"지금은 잠김":"인상 가정";
+  if(focus) t.focus({preventScroll:true}); t.scrollIntoView({block:"nearest",inline:"nearest"});
+  const y=$("top").getBoundingClientRect().top+scrollY; if(scrollY>y) scrollTo(0,y); }
+TABS.forEach((t,i)=>{ t.addEventListener("click",()=>openTab(t)); $(t.getAttribute("aria-controls")).addEventListener("beforematch",()=>openTab(t));
+  t.addEventListener("keydown",e=>{ const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:TABS.length-1}[e.key]; if(n===undefined) return; e.preventDefault(); openTab(TABS[(n+TABS.length)%TABS.length],true); }); });
+openTab(TABS[0]);
+// 가이드: 바깥을 눌러도 닫힌다. closedby를 모르는 브라우저는 배경 클릭으로 처리
+$("gopen").addEventListener("click",()=>$("guide").showModal());
+if(!("closedBy" in HTMLDialogElement.prototype)) $("guide").addEventListener("click",e=>{ if(e.target===e.currentTarget){ const q=e.target.getBoundingClientRect(); if(e.clientX<q.left||e.clientX>q.right||e.clientY<q.top||e.clientY>q.bottom) e.target.close(); } });
+PLAN=planOf(scen); legends(); render();
+let lastW=innerWidth; addEventListener("resize",()=>{ if(innerWidth!==lastW){ lastW=innerWidth; render(); } });
+</script>
+</body>
+</html>
