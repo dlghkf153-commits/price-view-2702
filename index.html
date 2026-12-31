@@ -21,17 +21,14 @@ h3{font-size:14px;margin:20px 0 4px}
 .note{font-size:12.5px;color:var(--sub);margin:10px 0 0}
 .head{display:flex;justify-content:space-between;align-items:start;gap:12px}
 
-/* 상단 고정: 조작 버튼 + 탭 */
+/* 상단 고정: 필터 묶음(연한 배경) + 탭 */
 .bar{position:sticky;top:0;z-index:5;background:var(--card);border-block:1px solid var(--line);box-shadow:0 4px 14px rgba(27,36,48,.06)}
-.panel{display:flex;flex-wrap:wrap;gap:6px 32px;padding-top:10px}
+.panel{display:flex;flex-wrap:wrap;align-items:center;gap:6px 28px;margin-top:12px;padding:8px 16px;border-radius:12px;background:#eff2f6}
+.ftit{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--sub)}
 .panel fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;align-items:center;gap:10px}
-:is(.panel legend,.tl){float:left;width:82px;padding:0;font-size:13px;font-weight:600;line-height:1.3;display:flex;align-items:center;gap:7px;white-space:nowrap}
-:is(.panel legend,.tl) span span{display:block;font-weight:400;color:var(--sub);font-size:11.5px}
-/* 기능 구분 점: 버튼 줄과 가이드가 같은 번호와 색을 쓴다 */
-.pt{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font-size:11px;font-weight:700;font-style:normal;line-height:1}
-.pt.a{background:var(--accent);color:#fff}.pt.b{background:var(--prem);color:#fff}.pt.c{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.tabrow{display:flex;align-items:center;gap:10px;margin-top:6px}
-.opts{display:inline-flex;background:var(--bg);border-radius:8px;padding:3px}
+.panel legend{float:left;width:60px;padding:0;font-size:13px;font-weight:600;line-height:1.3;white-space:nowrap}
+.panel legend span{display:block;font-weight:400;color:var(--sub);font-size:11.5px}
+.opts{display:inline-flex;background:#fff;border-radius:8px;padding:3px}
 .opts label{position:relative;cursor:pointer}.opts input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
 .opts span{display:block;padding:5px 12px;border-radius:6px;font-size:13px;color:var(--sub);white-space:nowrap}
 .opts small{display:block;font-size:11px;font-weight:400;line-height:1.3;opacity:.85}
@@ -39,16 +36,17 @@ h3{font-size:14px;margin:20px 0 4px}
 .ours input:checked+span{background:var(--accent);color:#fff;font-weight:600}
 .mkt input:checked+span{background:#fff;color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--prem)}
 .mkt:disabled .opts{opacity:.4}.mkt:disabled :is(label,input){cursor:not-allowed}
-.tabs{display:flex;flex:1;min-width:0;gap:4px;overflow-x:auto;scrollbar-width:none}
-.tabs button{border:0;background:none;font:inherit;font-size:14px;color:var(--sub);padding:9px 14px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent}
+.tabs{display:flex;gap:28px;margin-top:6px;overflow-x:auto;scrollbar-width:none}
+.tabs button{position:relative;flex:none;border:0;background:none;font:inherit;font-size:16px;font-weight:600;color:var(--sub);padding:11px 2px 12px;cursor:pointer;white-space:nowrap}
 .tabs button:hover{color:var(--ink)}
-.tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--accent)}
+.tabs button[aria-selected="true"]::after{content:"";position:absolute;inset:auto 0 0;border-bottom:3px solid var(--accent)}
 .tabs button:focus-visible{outline-offset:-3px}
 
 /* 가이드 */
 .gbtn{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:7px 12px;font:inherit;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}.gbtn:hover{border-color:var(--neutral)}
 #guide{border:0;border-radius:16px;padding:24px;width:min(420px,calc(100vw - 32px));color:var(--ink);box-shadow:0 16px 48px rgba(27,36,48,.22)}#guide::backdrop{background:rgba(27,36,48,.4)}
-#guide ol{list-style:none;margin:16px 0;padding:0;display:grid;gap:14px}#guide li{display:flex;gap:10px}#guide li .pt{margin-top:2px}#guide li b{display:block}#guide p{margin:0;font-size:13px;color:var(--sub)}
+#guide section{margin-top:12px;padding:12px 14px;border-radius:10px;background:#eff2f6}#guide h3{margin:0 0 4px;font-size:14px}#guide p{margin:14px 0 0;font-size:13px;color:var(--sub)}#guide section p{margin:2px 0 0;font-size:14px;color:var(--ink)}
 #guide form{margin-top:18px}#guide form button{width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;padding:11px;cursor:pointer}
 .phase{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.phase dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:3px 12px}.phase dd{margin:0;color:var(--ink);font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
 
@@ -126,12 +124,12 @@ tr.on td,td.on,th.on{background:var(--band)}
   .mk td:first-child{min-width:0}.mk :is(th,td){padding-inline:4px}
   .mtab small{display:block}.mtab :is(th,td){padding-inline:5px}
   .lead h2{font-size:18px}.dgrid{grid-template-columns:1fr}.mrow{grid-template-columns:1fr auto;gap:2px 8px}.mrow .mbar{grid-column:1/-1;grid-row:2}.mrow .ml small{display:inline;margin-left:6px}
-  .phase{grid-template-columns:1fr}:is(.panel legend,.tl){width:74px;gap:5px}.pt{width:16px;height:16px;font-size:10px}.tabrow{gap:4px}.tabrow .tl{width:auto}.tl>span{display:none}
-  .panel{gap:4px;padding-top:8px}.panel fieldset{width:100%}.opts{overflow-x:auto;scrollbar-width:none}
-  .opts span{padding:8px 7px}.tabs{gap:0}.tabs button{padding:10px 10px}
+  .phase{grid-template-columns:1fr}
+  .panel{gap:4px;margin-top:8px;padding:6px 10px}.ftit{display:none}.panel fieldset{width:100%}.opts{overflow-x:auto;scrollbar-width:none}
+  .opts span{padding:8px 7px}.tabs{gap:0;margin-top:2px}.tabs button{flex:1 0 auto;font-size:14px;padding:11px 7px 12px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.bar{position:static;box-shadow:none}.tabrow,#edit,.gbtn{display:none}[role=tabpanel][hidden]{display:block!important;content-visibility:visible!important}.card,.row,.tile{break-inside:avoid}}
+@media print{.bar{position:static;box-shadow:none}.tabs,#edit,.gbtn{display:none}[role=tabpanel][hidden]{display:block!important;content-visibility:visible!important}.card,.row,.tile{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -142,33 +140,33 @@ tr.on td,td.on,th.on{background:var(--band)}
 </header>
 <dialog id="guide" closedby="any" aria-labelledby="gh">
 <h2 id="gh">이렇게 보면 돼요</h2>
-<ol>
-<li><i class="pt a" aria-hidden="true">1</i><div><b>우리 가격</b>오른쪽으로 갈수록 많이 올리는 안이에요.</div></li>
-<li><i class="pt b" aria-hidden="true">2</i><div><b>주변 가격</b>주변 미용실도 올리면 어떻게 되는지 봐요.</div></li>
-<li><i class="pt c" aria-hidden="true">3</i><div><b>보기</b>궁금한 화면을 골라요. 한눈에만 봐도 돼요.</div></li>
-</ol>
+<section><h3>필터로 숫자 바꾸기</h3>
+<p><b>우리 가격</b> 오른쪽으로 갈수록 많이 올려요.</p>
+<p><b>주변 가격</b> 주변 미용실도 올리면 어떻게 되는지 봐요.</p></section>
+<section><h3>탭으로 화면 바꾸기</h3>
+<p>궁금한 내용을 골라요. <b>한눈에</b>만 봐도 돼요.</p></section>
 <p>파란색이 우리 매장이에요. 올린 뒤 이윤은 예상이에요.</p>
 <form method="dialog"><button>확인</button></form>
 </dialog>
 <div id="top"></div>
 <div class="bar"><div class="in">
-  <form class="panel" aria-label="가격 조건" onsubmit="return false">
-    <fieldset class="ours"><legend><i class="pt a" aria-hidden="true">1</i><span>우리 가격<span id="ourst">가격안 선택</span></span></legend><div class="opts" id="scen"></div></fieldset>
-    <fieldset class="mkt" id="mktset"><legend><i class="pt b" aria-hidden="true">2</i><span>주변 가격<span id="mktst">인상 가정</span></span></legend><div class="opts" id="mkt"></div></fieldset>
+  <form class="panel" aria-label="필터" onsubmit="return false">
+    <span class="ftit" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1.5 4h5M10.5 4h2M1.5 10h2M7.5 10h5"/><circle cx="8.5" cy="4" r="1.8"/><circle cx="5.5" cy="10" r="1.8"/></svg>필터</span>
+    <fieldset class="ours"><legend>우리 가격<span id="ourst">가격안 선택</span></legend><div class="opts" id="scen"></div></fieldset>
+    <fieldset class="mkt" id="mktset"><legend>주변 가격<span id="mktst">인상 가정</span></legend><div class="opts" id="mkt"></div></fieldset>
   </form>
-  <div class="tabrow"><div class="tl"><i class="pt c" aria-hidden="true">3</i><span>보기<span>화면 바꾸기</span></span></div>
   <div class="tabs" role="tablist" aria-label="보기 구분">
     <button role="tab" id="t1" aria-controls="p1" type="button">한눈에</button>
     <button role="tab" id="t2" aria-controls="p2" type="button">시술별 위치</button>
     <button role="tab" id="t3" aria-controls="p3" type="button">할인 구조</button>
     <button role="tab" id="t4" aria-controls="p4" type="button">월 이윤</button>
     <button role="tab" id="t5" aria-controls="p5" type="button">근거·표</button>
-  </div></div>
+  </div>
 </div></div>
 <main>
 
 <div role="tabpanel" id="p1" aria-labelledby="t1">
-<div class="lead"><h2 id="h1"></h2><p id="d1">위쪽 버튼으로 우리 가격안과 주변 인상 폭을 바꾸면 모든 숫자가 함께 바뀌어요.</p></div>
+<div class="lead"><h2 id="h1"></h2><p id="d1">위쪽 필터로 우리 가격안과 주변 인상 폭을 바꾸면 모든 숫자가 함께 바뀌어요.</p></div>
 <div class="tiles" id="sum"></div>
 <section class="card">
 <h2 id="inch"></h2>
