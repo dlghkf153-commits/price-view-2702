@@ -28,13 +28,13 @@ h3{font-size:14px;margin:20px 0 4px}
 .panel fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;align-items:center;gap:10px}
 .panel legend{float:left;width:60px;padding:0;font-size:13px;font-weight:600;line-height:1.3;white-space:nowrap}
 .panel legend span{display:block;font-weight:400;color:var(--sub);font-size:11.5px}
-.opts{display:inline-flex;background:#fff;border-radius:8px;padding:3px}
+.opts{display:inline-flex;gap:6px}
 .opts label{position:relative;cursor:pointer}.opts input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
-.opts span{display:block;padding:5px 12px;border-radius:6px;font-size:13px;color:var(--sub);white-space:nowrap}
+.opts span{display:block;padding:5px 12px;border:1px solid #c3cbd5;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(27,36,48,.1);font-size:13px;color:var(--ink);white-space:nowrap}
 .opts small{display:block;font-size:11px;font-weight:400;line-height:1.3;opacity:.85}
-.opts label:hover span{color:var(--ink)}.opts input:focus-visible+span{outline:2px solid var(--accent);outline-offset:1px}
-.ours input:checked+span{background:var(--accent);color:#fff;font-weight:600}
-.mkt input:checked+span{background:#fff;color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--prem)}
+.opts label:hover span{border-color:var(--accent)}.opts input:focus-visible+span{outline:2px solid var(--accent);outline-offset:1px}
+.ours input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.mkt input:checked+span{border-color:var(--prem);font-weight:600;box-shadow:inset 0 0 0 1px var(--prem)}
 .mkt:disabled .opts{opacity:.4}.mkt:disabled :is(label,input){cursor:not-allowed}
 .tabs{display:flex;gap:28px;margin-top:6px;overflow-x:auto;scrollbar-width:none}
 .tabs button{position:relative;flex:none;border:0;background:none;font:inherit;font-size:16px;font-weight:600;color:var(--sub);padding:11px 2px 12px;cursor:pointer;white-space:nowrap}
@@ -91,7 +91,7 @@ h3{font-size:14px;margin:20px 0 4px}
 .pill.out{background:#f1f2f4;color:var(--sub)}.pill.warn{background:#fff1e6;color:#a4480a}.pill.bait{background:var(--bait);color:var(--ink)}
 svg{display:block}.legend svg{display:inline-block}
 svg text{font-family:Pretendard,system-ui,sans-serif;font-variant-numeric:tabular-nums}
-#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:12px;line-height:1.6;padding:8px 11px;border-radius:8px;opacity:0;transition:opacity .1s;z-index:9;max-width:320px;box-shadow:0 4px 16px rgba(27,36,48,.18)}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:12px;line-height:1.6;padding:8px 11px;border-radius:8px;opacity:0;transition:opacity .1s;z-index:22;max-width:320px;box-shadow:0 4px 16px rgba(27,36,48,.18)}
 #tip b{display:block;font-size:13px}
 table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
 th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
@@ -125,14 +125,24 @@ tr.on td,td.on,th.on{background:var(--band)}
   .mtab small{display:block}.mtab :is(th,td){padding-inline:5px}
   .lead h2{font-size:18px}.dgrid{grid-template-columns:1fr}.mrow{grid-template-columns:1fr auto;gap:2px 8px}.mrow .mbar{grid-column:1/-1;grid-row:2}.mrow .ml small{display:inline;margin-left:6px}
   .phase{grid-template-columns:1fr}
-  .panel{gap:4px;margin-top:8px;padding:6px 10px}.ftit{display:none}.panel fieldset{width:100%}.opts{overflow-x:auto;scrollbar-width:none}
-  .opts span{padding:8px 7px}.tabs{gap:0;margin-top:2px}.tabs button{flex:1 0 auto;font-size:14px;padding:11px 7px 12px}
+  .panel{gap:4px;margin-top:8px;padding:6px 10px}.ftit{display:none}.panel fieldset{width:100%}.opts{gap:4px;margin:-4px;padding:4px;overflow-x:auto;scrollbar-width:none}
+  .opts span{padding:7px 6px}.tabs{gap:0;margin-top:2px}.tabs button{flex:1 0 auto;font-size:14px;padding:11px 7px 12px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.bar{position:static;box-shadow:none}.tabs,#edit,.gbtn{display:none}[role=tabpanel][hidden]{display:block!important;content-visibility:visible!important}.card,.row,.tile{break-inside:avoid}}
 /* 휴대폰으로 열었을 때 PC 권장 팝업 */
 #pc{border:0;border-radius:16px;padding:24px;width:min(360px,calc(100vw - 32px));background:#fff;color:var(--ink);box-shadow:0 16px 48px rgba(27,36,48,.22);text-align:center}#pc::backdrop{background:rgba(27,36,48,.5)}#pc:modal{overscroll-behavior:contain}
 #pc h2{margin:0;font-size:18px}#pc p{margin:8px 0 18px;font-size:14px;color:var(--sub)}#pc button{width:100%;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;padding:12px;cursor:pointer}
+/* 눌러보기 안내: 대상만 밝게 두고 말풍선을 붙인다 */
+.spot{position:fixed;z-index:20;border-radius:14px;box-shadow:0 0 0 200vmax rgba(27,36,48,.55);pointer-events:none}
+.coach{position:fixed;z-index:21;display:flex;gap:10px;align-items:flex-start;width:max-content;max-width:min(350px,calc(100vw - 24px));padding:14px 12px 14px 16px;border-radius:12px;background:#1356f0;color:#fff;font-size:14px;line-height:1.5;letter-spacing:-.01em;word-break:keep-all;box-shadow:0 10px 30px rgba(27,36,48,.3)}
+.coach::before{content:"";position:absolute;left:var(--ax);top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:2px;background:inherit;rotate:45deg}.coach.up::before{top:auto;bottom:-6px}
+.coach b{display:block;font-size:16px}.coach svg{flex:none;margin-top:2px}.coach button{flex:none;margin:-4px 0 0;padding:6px;border:0;border-radius:6px;background:none;color:#fff;line-height:0;cursor:pointer}.coach button svg{margin:0}
+@keyframes nudge{to{border-color:#1356f0;box-shadow:0 0 0 3px rgba(19,86,240,.3)}}
+@media print{.spot,.coach{display:none}}
+[data-coach=filter] .ours input:not(:checked)+span{animation:nudge .8s ease-in-out infinite alternate}
+/* 필터를 바꾸면 바뀐 숫자를 잠깐 파랗게 */
+@keyframes hitc{from{color:var(--accent)}}@keyframes hitb{from{background:#d6e2fd}}.hit .lead h2{animation:hitc 1.6s ease-in}.hit #sum .tile{animation:hitb 1.6s ease-in}
 </style>
 </head>
 <body>
@@ -197,7 +207,7 @@ tr.on td,td.on,th.on{background:var(--band)}
 </div>
 
 <div role="tabpanel" id="p2" aria-labelledby="t2">
-<div class="lead"><h2 id="h2"></h2><p id="d2">점 하나가 주변 미용실 한 곳이고, 왼쪽일수록 저렴해요. 큰 파란 점이 올린 뒤 우리 단골이 내는 가격이에요. 점에 마우스를 올리면 매장별 가격이 나와요.</p></div>
+<div class="lead"><h2 id="h2"></h2><p id="d2">점 하나가 주변 미용실 한 곳이고, 왼쪽일수록 저렴해요. 큰 파란 점이 올린 뒤 우리 단골이 내는 가격이에요. 점을 누르거나 마우스를 올리면 매장별 가격이 나와요.</p></div>
 <section class="card">
 <div class="head"><h2>시술별 위치</h2><button type="button" class="link" id="edit" aria-pressed="false">정가 직접 수정</button></div>
 <div class="legend" id="lg2"></div>
@@ -357,8 +367,8 @@ function showTip(x,y,L){ tip.replaceChildren(...L.map((t,i)=>{const e=document.c
   tip.style.left=Math.max(8,Math.min(x+14,innerWidth-r.width-8))+"px"; tip.style.top=(y+14+r.height>innerHeight?y-r.height-10:y+14)+"px"; tip.style.opacity=1; }
 const hideTip=()=>{tip.style.opacity=0};
 addEventListener("keydown",e=>{if(e.key==="Escape")hideTip()}); addEventListener("scroll",hideTip,{passive:true});
-function tipOn(e,L){ e.setAttribute("tabindex","0"); e.setAttribute("role","img"); e.setAttribute("aria-label",L.join(". ")); e.style.cursor="help";
-  e.addEventListener("pointermove",v=>showTip(v.clientX,v.clientY,L)); e.addEventListener("pointerleave",hideTip);
+function tipOn(e,L){ e.setAttribute("tabindex","0"); e.setAttribute("role","img"); e.setAttribute("aria-label",L.join(". ")); e.style.cursor="pointer";
+  e.addEventListener("pointermove",v=>showTip(v.clientX,v.clientY,L)); e.addEventListener("pointerleave",hideTip); e.addEventListener("click",v=>showTip(v.clientX,v.clientY,L));
   e.addEventListener("focus",()=>{const r=e.getBoundingClientRect(); showTip(r.x+r.width/2,r.y+r.height/2,L)}); e.addEventListener("blur",hideTip); return e; }
 const NS="http://www.w3.org/2000/svg";
 function el(n,a,p){const e=document.createElementNS(NS,n);for(const x in a)e.setAttribute(x,a[x]);if(p)p.appendChild(e);return e}
@@ -557,20 +567,46 @@ function render(){ hideTip(); const S=sim(PLAN); phase(); summary(S); increase()
   document.querySelectorAll("#scen input").forEach(e=>e.checked=e.value===scen&&!edited);
   $("ourst").textContent=edited?"직접 수정함":"가격안 선택";
   const b=$("edit"); b.setAttribute("aria-pressed",editing); b.textContent=editing?"수정 칸 닫기":"정가 직접 수정"; }
-const radios=(id,items,on,fn)=>{ const e=$(id); e.innerHTML=items.map(([v,t])=>`<label><input type="radio" name="${id}" value="${v}"${v===on?" checked":""}><span>${t}</span></label>`).join(""); e.addEventListener("change",x=>{ fn(x.target.value); render(); }); };
+let hitT; const radios=(id,items,on,fn)=>{ const e=$(id); e.innerHTML=items.map(([v,t])=>`<label><input type="radio" name="${id}" value="${v}"${v===on?" checked":""}><span>${t}</span></label>`).join(""); e.addEventListener("change",x=>{ fn(x.target.value); render(); const m=document.querySelector("main"); m.classList.remove("hit"); void m.offsetWidth; m.classList.add("hit"); clearTimeout(hitT); hitT=setTimeout(()=>m.classList.remove("hit"),1700); }); };
 radios("scen",Object.entries(SCEN).map(([v,o])=>[v,o.btn]),"A",v=>{ scen=v; edited=false; PLAN=planOf(v); });
 radios("mkt",MKT,0,v=>{ mkt=+v; });
 // 재료비율 두 칸. 0~60 사이 숫자만 받고, 아니면 이전 값으로 되돌린다
 [["mcut","MATCUT"],["metc","MAT"]].forEach(([id,k])=>{ const e=$(id); e.value=C[k]*100; e.addEventListener("change",()=>{ const v=e.valueAsNumber; if(v>=0&&v<=60){ C[k]=v/100; render(); } e.value=Math.round(C[k]*1000)/10; }); });
 $("edit").addEventListener("click",()=>{ editing=!editing; render(); });
 
+// 눌러보기 안내. 아무 데나 누르거나 Esc로 닫는다. 닫은 뒤 새로고침해도 다시 뜨지 않고, 링크를 새로 열면 다시 뜬다
+let endCoach=()=>{};
+function coach(key,targets,point,title,text,{up=false,done=()=>{}}={}){
+  try{ if(sessionStorage.getItem("coach-"+key)) return false; }catch{}
+  endCoach(); const spot=document.createElement("div"), box=document.createElement("div"), off=new AbortController(), signal=off.signal, B=document.body;
+  spot.className="spot"; box.className=up?"coach up":"coach"; box.setAttribute("role","status");
+  box.innerHTML=`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2 1.1a2.2 2.2 0 0 1 1.7 2.5l-.7 4.2A4 4 0 0 1 14.3 21H12a4 4 0 0 1-3.1-1.5L5 14.7a1.5 1.5 0 0 1 2.2-2L9 14"/></svg><div><b>${title}</b>${text}</div><button type="button" aria-label="안내 닫기"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></button>`;
+  const place=()=>{ const r=targets().map(e=>e.getBoundingClientRect()), l=Math.max(4,Math.min(...r.map(x=>x.left))-6), R=Math.min(innerWidth-4,Math.max(...r.map(x=>x.right))+6), t=Math.min(...r.map(x=>x.top))-6, b=Math.max(...r.map(x=>x.bottom))+6;
+    if(R-l<20) return endCoach();
+    spot.style.cssText=`left:${l}px;top:${t}px;width:${R-l}px;height:${b-t}px`;
+    const p=point().getBoundingClientRect(), x=p.left+p.width/2, w=box.offsetWidth, L=Math.max(12,Math.min(x-w/2,innerWidth-w-12));
+    box.style.left=L+"px"; box.style.top=(up?t-box.offsetHeight-14:b+14)+"px"; box.style.setProperty("--ax",x-L+"px"); };
+  endCoach=()=>{ endCoach=()=>{}; off.abort(); spot.remove(); box.remove(); delete B.dataset.coach; try{ sessionStorage.setItem("coach-"+key,"1"); }catch{} done(); };
+  B.append(spot,box); B.dataset.coach=key; place(); document.fonts.ready.then(()=>{ if(box.isConnected) place(); });
+  addEventListener("click",()=>endCoach(),{capture:true,signal}); addEventListener("keydown",e=>{ if(e.key==="Escape") endCoach(); },{signal});
+  addEventListener("scroll",place,{passive:true,signal}); addEventListener("resize",place,{signal}); return true;
+}
+const coachFilter=()=>coach("filter",()=>[document.querySelector(".panel")],()=>$("scen").lastElementChild,"버튼을 눌러보세요","아래 금액과 이윤이 바로 바뀌어요.");
+// 시술별 위치 첫 진입: 첫 시술의 가운데쯤 있는 매장 점을 골라 가격을 예시로 보여준다
+function coachDots(){
+  const chart=()=>$("rows").querySelector(".chart"), dot=()=>{ const r=chart().getBoundingClientRect(), c=r.left+r.width/2, d=e=>Math.abs(e.getBoundingClientRect().left-c); return [...chart().querySelectorAll('circle[r="5"]')].sort((a,b)=>d(a)-d(b))[0]; };
+  if($("p2").hasAttribute("hidden")) return; let seen; try{ seen=sessionStorage.getItem("coach-dots"); }catch{} if(seen) return;
+  if(chart().getBoundingClientRect().bottom>innerHeight-110) chart().scrollIntoView({block:"center",behavior:"instant"});
+  if(coach("dots",()=>[chart()],dot,matchMedia("(hover:none)").matches?"점을 눌러보세요":"점을 누르거나 마우스를 올려보세요","주변 미용실 이름과 조사한 가격이 나와요.",{up:true,done:hideTip})) setTimeout(()=>{ if(document.body.dataset.coach==="dots") dot().dispatchEvent(new FocusEvent("focus")); },150);
+}
+
 /* 탭. 할인 구조·월 이윤은 주변 가격과 무관해 그 버튼을 잠근다 */
 const TABS=[...document.querySelectorAll("[role=tab]")], NOMKT=["t3","t4"];
-function openTab(t,focus){ hideTip();
+function openTab(t,focus){ hideTip(); endCoach();
   TABS.forEach(x=>{ const on=x===t, p=$(x.getAttribute("aria-controls")); x.setAttribute("aria-selected",on); x.tabIndex=on?0:-1; if(on) p.removeAttribute("hidden"); else p.setAttribute("hidden","until-found"); });
   const off=NOMKT.includes(t.id); $("mktset").disabled=off; $("mktst").textContent=off?"지금은 잠김":"인상 가정";
   if(focus) t.focus({preventScroll:true}); t.scrollIntoView({block:"nearest",inline:"nearest"});
-  const y=$("top").getBoundingClientRect().top+scrollY; if(scrollY>y) scrollTo(0,y); }
+  const y=$("top").getBoundingClientRect().top+scrollY; if(scrollY>y) scrollTo(0,y); if(t.id==="t2") setTimeout(coachDots,80); }
 TABS.forEach((t,i)=>{ t.addEventListener("click",()=>openTab(t)); $(t.getAttribute("aria-controls")).addEventListener("beforematch",()=>openTab(t));
   t.addEventListener("keydown",e=>{ const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:TABS.length-1}[e.key]; if(n===undefined) return; e.preventDefault(); openTab(TABS[(n+TABS.length)%TABS.length],true); }); });
 openTab(TABS[0]);
@@ -581,7 +617,7 @@ PLAN=planOf(scen); legends(); render();
 let lastW=innerWidth; addEventListener("resize",()=>{ if(innerWidth!==lastW){ lastW=innerWidth; render(); } });
 // 휴대폰으로 열면 PC를 권한다. 닫은 뒤 새로고침해도 다시 뜨지 않고, 링크를 새로 열면 다시 뜬다
 { const d=document.getElementById("pc"), phone=Math.min(screen.width,screen.height)<760&&(matchMedia("(pointer:coarse)").matches||/Mobi/i.test(navigator.userAgent)); let seen; try{ seen=sessionStorage.getItem("pc"); }catch{}
-  d.addEventListener("close",()=>{ try{ sessionStorage.setItem("pc","1"); }catch{} }); if(phone&&!seen) d.showModal(); }
+  d.addEventListener("close",()=>{ try{ sessionStorage.setItem("pc","1"); }catch{} }); if(phone&&!seen){ d.addEventListener("close",coachFilter); d.showModal(); } else coachFilter(); }
 </script>
 </body>
 </html>
